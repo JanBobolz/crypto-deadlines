@@ -599,7 +599,7 @@ async function load() {
   $('#load-state').hidden = false;
   $('#load-state').textContent = 'Gathering the dates…';
   try {
-    const response = await fetch('./data/conferences.json');
+    const response = await fetch(new URL('../data/conferences.json', import.meta.url));
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     data = await response.json();
     events = flattenVenues(data);

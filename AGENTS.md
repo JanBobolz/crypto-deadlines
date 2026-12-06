@@ -13,10 +13,12 @@ python3 -m http.server 8000 --bind 127.0.0.1
 Open http://127.0.0.1:8000. Use HTTP rather than opening `index.html` through `file://`.
 
 - `index.html`: header and Calendar/Venues views.
-- `app.js`: rendering, navigation, search, shared conference cards, and interactions.
-- `calendar.js`: shared deadline labels/emoji/visibility metadata, ISO date parsing, locale week starts, calendar range, event normalization, and card history/edition selection.
-- `preferences.js`: preference parsing, serialization, and star/hide updates.
-- `styles.css`: responsive layout and light/dark styling.
+- `assets/app.js`: rendering, navigation, search, shared conference cards, and interactions.
+- `assets/calendar.js`: shared deadline labels/emoji/visibility metadata, ISO date parsing, locale week starts, calendar range, event normalization, and card history/edition selection.
+- `assets/preferences.js`: preference parsing, serialization, and star/hide updates.
+- `assets/styles.css`: responsive layout and light/dark styling.
+
+Static resources live under `assets/` and `data/`; keep URLs relative so deployment under `/crypto-deadlines/` works. JavaScript imports are relative to the importing module, and the JSON fetch resolves from `import.meta.url`. Manifest icon URLs are relative to the manifest in `assets/`.
 
 Keep the README limited to the general goal and conference JSON format. Put implementation and maintenance notes here.
 
@@ -67,7 +69,7 @@ Arrays are deduplicated and sorted. Missing `hiddenVenues` in older version 1 da
 
 ## Verification
 
-Run `python3 scripts/validate_conferences.py` before submitting data changes. It uses only Python's standard library and checks JSON syntax (including duplicate keys), required/allowed fields, ID uniqueness, ISO dates/times, URLs, and confirmed/projected submission conflicts. Unknown dates remain omitted, and empty deadline objects are valid. Keep its deadline types and accepted timestamp syntax aligned with `calendar.js` when extending the format.
+Run `python3 scripts/validate_conferences.py` before submitting data changes. It uses only Python's standard library and checks JSON syntax (including duplicate keys), required/allowed fields, ID uniqueness, ISO dates/times, URLs, and confirmed/projected submission conflicts. Unknown dates remain omitted, and empty deadline objects are valid. Keep its deadline types and accepted timestamp syntax aligned with `assets/calendar.js` when extending the format.
 
 `.github/workflows/validate-conferences.yml` runs the validator and its regression checks on all pull requests and pushes, plus manual dispatches. Keep the `Validate conference JSON` job name stable so it can be required by a GitHub branch ruleset. Run validator tests locally with `python3 -m unittest discover -s scripts -p 'test_*.py'`.
 
