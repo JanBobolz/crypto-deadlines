@@ -105,18 +105,41 @@ function hideControl(venue) {
   return button;
 }
 
-function starControl(venue, edition) {
-  const starred = edition ? editionStarred(venue.id, edition.id) : venueStarred(venue.id);
+function starControl(venue) {
+  const starred = venueStarred(venue.id);
   const button = element('button', 'star-control', starred ? '★' : '☆');
   button.type = 'button';
   button.dataset.starVenue = venue.id;
-  button.dataset.preferenceKey = JSON.stringify(['star', venue.id, edition?.id || null]);
-  if (edition) button.dataset.starEdition = edition.id;
+  button.dataset.preferenceKey = JSON.stringify(['star', venue.id, null]);
   button.setAttribute('aria-pressed', String(starred));
-  button.setAttribute('aria-label', `${starred ? 'Unstar' : 'Star'} ${edition ? `${venue.name} ${edition.label}` : venue.name}`);
-  button.title = edition ? 'Show early-reject, rebuttal, notification, and camera-ready dates for this edition' : 'Highlight this venue in the calendar';
-  button.addEventListener('click', () => applyPreferences(toggleStar(preferences, venue.id, edition?.id), button.dataset.preferenceKey));
+  button.setAttribute('aria-label', `${starred ? 'Unstar' : 'Star'} ${venue.name}`);
+  button.title = 'Highlight this venue in the calendar';
+  button.addEventListener('click', () => applyPreferences(toggleStar(preferences, venue.id), button.dataset.preferenceKey));
   return button;
+}
+
+function editionCalendarControl(venue, edition) {
+  const enabled = editionStarred(venue.id, edition.id);
+  const label = element('label', 'edition-calendar-control');
+  const checkbox = element('input');
+  checkbox.type = 'checkbox';
+  checkbox.checked = enabled;
+  checkbox.dataset.calendarEdition = edition.id;
+  checkbox.dataset.preferenceKey = JSON.stringify(['star', venue.id, edition.id]);
+  checkbox.setAttribute('aria-label', `Show all dates in calendar for ${venue.name} ${edition.label}`);
+  label.title = 'Include early-reject, rebuttal, notification, and camera-ready dates in the calendar';
+  checkbox.addEventListener('change', () => {
+    if (!checkbox.checked) {
+      for (const event of events) {
+        if (event.venue.id === venue.id && event.edition.id === edition.id && secondaryEvent(event)) {
+          revealedEvents.delete(event.id);
+        }
+      }
+    }
+    applyPreferences(toggleStar(preferences, venue.id, edition.id), checkbox.dataset.preferenceKey);
+  });
+  label.append(checkbox, element('span', '', 'Show all dates in calendar'));
+  return label;
 }
 
 function setView() {
@@ -208,13 +231,14 @@ function conferenceCard(venue, { selectedEvent, onClose } = {}) {
     const section = element('section', 'details-edition');
     const heading = element('div', 'edition-heading');
     const editionTitle = element('h3');
-    editionTitle.append(starControl(venue, edition), document.createTextNode(edition.label));
+    editionTitle.append(document.createTextNode(edition.label));
     appendWebsiteLink(editionTitle, edition.url, `${venue.name} ${edition.label}`);
     heading.append(editionTitle);
     section.append(heading);
     if (edition.location) section.append(element('p', 'details-meta', edition.location));
     if (edition.notes) section.append(element('p', 'details-meta', edition.notes));
     editionEvents.forEach(item => section.append(deadlineControl(item, item.id === selectedEvent?.id)));
+    if (editionEvents.some(secondaryEvent)) section.append(editionCalendarControl(venue, edition));
     card.append(section);
   }
   if (cardData.history.length) {

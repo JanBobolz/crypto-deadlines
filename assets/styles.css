@@ -1344,6 +1344,7 @@ main {
 
 .conference-card .edition-heading {
   gap: 10px;
+  flex-wrap: wrap;
   margin-bottom: 12px;
 }
 
@@ -1500,6 +1501,27 @@ main {
 .hide-control[aria-pressed=true] {
   background: #f4f1ed;
   border-style: dashed;
+}
+
+.edition-calendar-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  max-width: 100%;
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.edition-calendar-control input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  flex-shrink: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
 }
 
 .conference-card.is-hidden {
@@ -1723,7 +1745,7 @@ main {
   grid-row: span 180;
 }
 
-/* Icon-only star toggles sit directly before venue and edition names. */
+/* Icon-only star toggles sit directly before venue names. */
 
 .conference-card .star-control {
   display: inline-flex;
@@ -1754,10 +1776,6 @@ main {
 .conference-card .star-control:hover {
   background: color-mix(in srgb,var(--accent) 12%,transparent);
   opacity: 1;
-}
-
-.conference-card .edition-heading .star-control {
-  font-size: 21px;
 }
 
 .calendar-venue-short {
