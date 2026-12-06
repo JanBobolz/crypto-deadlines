@@ -67,4 +67,8 @@ Arrays are deduplicated and sorted. Missing `hiddenVenues` in older version 1 da
 
 ## Verification
 
+Run `python3 scripts/validate_conferences.py` before submitting data changes. It uses only Python's standard library and checks JSON syntax (including duplicate keys), required/allowed fields, ID uniqueness, ISO dates/times, URLs, and confirmed/projected submission conflicts. Unknown dates remain omitted, and empty deadline objects are valid. Keep its deadline types and accepted timestamp syntax aligned with `calendar.js` when extending the format.
+
+`.github/workflows/validate-conferences.yml` runs the validator and its regression checks on all pull requests and pushes, plus manual dispatches. Keep the `Validate conference JSON` job name stable so it can be required by a GitHub branch ruleset. Run validator tests locally with `python3 -m unittest discover -s scripts -p 'test_*.py'`.
+
 Validate edited JSON and run `git diff --check`. For behavioral changes, check the relevant interactions in a browser. Pay particular attention to partial weeks/month boundaries, leap years, time zones, preference persistence, narrow layouts, keyboard focus, and live color-preference changes when affected. Documentation-only changes do not need browser checks.

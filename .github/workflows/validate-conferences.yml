@@ -1,0 +1,23 @@
+name: Conference data
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate conference JSON
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Test the validator
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Validate conference data
+        run: python3 scripts/validate_conferences.py
