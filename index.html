@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b96b37" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="A little perspective for your next paper. Explore conference submission, rebuttal, and notification deadlines in one continuous calendar.">
+  <title>Crypto Deadlines</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23b96b37'/%3E%3Cpath d='M11 14h18v16H11zM15 10v8m10-8v8M11 21h18' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Crypto Deadlines home">
+      <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M8 3v6m8-6v6M4 12h16m-11 4h2"/></svg></span>
+      <span>crypto<span class="brand-light">deadlines</span><span class="brand-period">.</span></span>
+    </a>
+    <span class="header-note">Less date hunting. More research.</span>
+    <nav class="view-nav" aria-label="Main">
+      <a href="#calendar" data-view="calendar">Calendar</a>
+      <a href="#venues" data-view="venues">Venues</a>
+    </nav>
+  </header>
+  <p id="preference-status" class="preference-status" role="status" hidden></p>
+  <main>
+    <section class="calendar-shell" aria-label="Conference deadlines">
+      <div class="calendar-toolbar">
+        <div class="navigation">
+          <button id="today" class="today-button" type="button">Today</button>
+          <div class="month-controls">
+            <button id="previous-month" class="icon-button" type="button" aria-label="Previous month">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 7-5 5 5 5"/></svg>
+            </button>
+            <button id="next-month" class="icon-button" type="button" aria-label="Next month">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 7 5 5-5 5"/></svg>
+            </button>
+          </div>
+          <div class="month-picker">
+            <select id="month-jump" aria-label="Jump to month"></select>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+          </div>
+        </div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input id="search" type="search" placeholder="Find a conference…" aria-label="Search conferences" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </div>
+      <span id="event-count" class="visually-hidden" role="status" aria-live="polite">Loading deadlines…</span>
+      <div id="calendar-scroll" class="calendar-scroll" tabindex="0" aria-label="Scrollable calendar, one year back through one year ahead">
+        <div class="calendar-surface">
+          <div id="weekdays" class="weekdays"></div>
+          <div id="calendar-body" class="calendar-body"></div>
+        </div>
+        <div id="load-state" class="load-state" role="status">Gathering the dates…</div>
+      </div>
+      <div class="calendar-footer">
+        <span><span class="today-key"></span>Today<span class="footer-divider">/</span>Hover to preview · select for details</span>
+        <div class="calendar-footer-links">
+          <span id="timezone-label"></span>
+          <a href="https://github.com/JanBobolz/crypto-deadlines" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+    <section id="venues-view" class="venues-view" aria-labelledby="venues-title" hidden>
+      <div class="venues-toolbar">
+        <div>
+          <h1 id="venues-title">Venues</h1>
+          <p>Star venues to highlight them or hide them from the calendar. Star editions to show their early-reject, rebuttal, notification, and camera-ready dates.</p>
+        </div>
+        <label class="venues-search">
+          Find a venue
+          <input id="venue-search" type="search" placeholder="Name or short name…">
+        </label>
+      </div>
+      <div id="venue-list" aria-live="polite">Loading venues…</div>
+    </section>
+  </main>
+  <aside id="event-details" class="event-details" role="dialog" aria-labelledby="details-title" hidden></aside>
+</body>
+</html>

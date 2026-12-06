@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "venues": [
+    {
+      "id": "crypto",
+      "shortName": "C",
+      "name": "Crypto",
+      "url": "https://crypto.iacr.org/",
+      "editions": [
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://crypto.iacr.org/2024/",
+          "deadlines": {
+            "submission": "2024-02-13T23:59:00-12:00"
+          },
+          "sources": [
+            "https://crypto.iacr.org/2024/papersubmission.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2025",
+          "label": "2025",
+          "url": "https://crypto.iacr.org/2025/",
+          "deadlines": {
+            "submission": "2025-02-13T23:59:00-12:00"
+          },
+          "sources": [
+            "https://crypto.iacr.org/2025/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026",
+          "label": "2026",
+          "url": "https://crypto.iacr.org/2026/",
+          "location": "Santa Barbara, CA, USA",
+          "deadlines": {
+            "submission": "2026-02-12T23:59:00-08:00",
+            "early-reject": "2026-04-07",
+            "rebuttal": "2026-04-13",
+            "notification": "2026-05-04",
+            "camera-ready": "2026-06-08"
+          },
+          "sources": [
+            "https://crypto.iacr.org/2026/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027",
+          "label": "2027",
+          "url": "https://crypto.iacr.org/2027/",
+          "deadlines": {
+            "submission-projected": "2027-02-11"
+          },
+          "sources": [
+            "https://crypto.iacr.org/2024/papersubmission.php",
+            "https://crypto.iacr.org/2025/callforpapers.php",
+            "https://crypto.iacr.org/2026/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "ccs",
+      "shortName": "CCS",
+      "name": "CCS",
+      "url": "https://www.sigsac.org/ccs.html",
+      "editions": [
+        {
+          "id": "2024-round-1",
+          "label": "2024 · Round 1",
+          "url": "https://www.sigsac.org/ccs/CCS2024/",
+          "deadlines": {
+            "submission": "2024-01-28T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.sigsac.org/ccs/CCS2024/call-for/call-for-papers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2024-round-2",
+          "label": "2024 · Round 2",
+          "url": "https://www.sigsac.org/ccs/CCS2024/",
+          "deadlines": {
+            "submission": "2024-04-29T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.sigsac.org/ccs/CCS2024/call-for/call-for-papers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2025-round-1",
+          "label": "2025 · Round 1",
+          "url": "https://www.sigsac.org/ccs/CCS2025/",
+          "deadlines": {
+            "submission": "2025-01-09T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.sigsac.org/ccs/CCS2025/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2025-round-2",
+          "label": "2025 · Round 2",
+          "url": "https://www.sigsac.org/ccs/CCS2025/",
+          "deadlines": {
+            "submission": "2025-04-14T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.sigsac.org/ccs/CCS2025/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-round-1",
+          "label": "2026 · Round 1",
+          "url": "https://www.sigsac.org/ccs/CCS2026/",
+          "location": "The Hague, Netherlands",
+          "deadlines": {
+            "submission": "2026-01-14T23:59:00-12:00",
+            "early-reject": "2026-02-20",
+            "rebuttal": "2026-03-20",
+            "notification": "2026-04-09",
+            "camera-ready": "2026-08-09"
+          },
+          "sources": [
+            "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-round-2",
+          "label": "2026 · Round 2",
+          "url": "https://www.sigsac.org/ccs/CCS2026/",
+          "location": "The Hague, Netherlands",
+          "deadlines": {
+            "submission": "2026-04-29T23:59:00-12:00",
+            "early-reject": "2026-06-12",
+            "rebuttal": "2026-07-01",
+            "notification": "2026-07-17",
+            "camera-ready": "2026-09-13"
+          },
+          "sources": [
+            "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-round-1",
+          "label": "2027 · Round 1",
+          "url": "https://www.sigsac.org/ccs/CCS2027/",
+          "location": "Atlanta, GA, USA",
+          "deadlines": {
+            "submission-projected": "2027-01-15T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+            "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-round-2",
+          "label": "2027 · Round 2",
+          "url": "https://www.sigsac.org/ccs/CCS2027/",
+          "location": "Atlanta, GA, USA",
+          "deadlines": {
+            "submission-projected": "2027-04-19T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.sigsac.org/ccs/CCS2027/cfp.html",
+            "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
+          ],
+          "verifiedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "acns",
+      "shortName": "ACNS",
+      "name": "ACNS",
+      "url": "https://link.springer.com/conference/acns",
+      "editions": [
+        {
+          "id": "2025-round-1",
+          "label": "2025 · Round 1",
+          "url": "https://acns2025.fordaysec.de/",
+          "deadlines": {
+            "submission": "2024-09-09T23:59:00-12:00"
+          },
+          "sources": [
+            "https://fordaysec.de/wp-content/uploads/2024/04/ACNS-2025-main-conference-CFP-4.pdf"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2025-round-2",
+          "label": "2025 · Round 2",
+          "url": "https://acns2025.fordaysec.de/",
+          "deadlines": {
+            "submission": "2025-01-13T23:59:00-12:00"
+          },
+          "sources": [
+            "https://fordaysec.de/wp-content/uploads/2024/04/ACNS-2025-main-conference-CFP-4.pdf"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-round-1",
+          "label": "2026 · Round 1",
+          "url": "https://acns2026.github.io/",
+          "deadlines": {
+            "submission": "2025-09-26T23:59:00-12:00"
+          },
+          "sources": [
+            "https://acns2026.github.io/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-round-2",
+          "label": "2026 · Round 2",
+          "url": "https://acns2026.github.io/",
+          "deadlines": {
+            "submission": "2026-01-23T23:59:00-12:00"
+          },
+          "sources": [
+            "https://acns2026.github.io/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-round-1",
+          "label": "2027 · Round 1",
+          "url": "https://acns2027.isg.rhul.ac.uk/",
+          "location": "Egham, United Kingdom",
+          "deadlines": {
+            "submission": "2026-09-24T23:59:00-12:00",
+            "notification": "2026-11-26T23:59:00-12:00"
+          },
+          "sources": [
+            "https://acns2027.isg.rhul.ac.uk/calls/papers/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-round-2",
+          "label": "2027 · Round 2",
+          "url": "https://acns2027.isg.rhul.ac.uk/",
+          "location": "Egham, United Kingdom",
+          "deadlines": {
+            "submission": "2027-01-21T23:59:00-12:00",
+            "notification": "2027-03-25T23:59:00-12:00"
+          },
+          "sources": [
+            "https://acns2027.isg.rhul.ac.uk/calls/papers/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2028-round-1",
+          "label": "2028 · Round 1",
+          "deadlines": {
+            "submission-projected": "2027-09-23"
+          },
+          "sources": [
+            "https://fordaysec.de/wp-content/uploads/2024/04/ACNS-2025-main-conference-CFP-4.pdf",
+            "https://acns2026.github.io/cfp.html",
+            "https://acns2027.isg.rhul.ac.uk/calls/papers/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2028-round-2",
+          "label": "2028 · Round 2",
+          "deadlines": {
+            "submission-projected": "2028-01-20"
+          },
+          "sources": [
+            "https://fordaysec.de/wp-content/uploads/2024/04/ACNS-2025-main-conference-CFP-4.pdf",
+            "https://acns2026.github.io/cfp.html",
+            "https://acns2027.isg.rhul.ac.uk/calls/papers/"
+          ],
+          "verifiedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "eurosp",
+      "shortName": "EuroS&P",
+      "name": "EuroS&P",
+      "url": "https://eurosp2027.ieee-security.org/",
+      "editions": [
+        {
+          "id": "2025",
+          "label": "2025",
+          "url": "https://eurosp2025.ieee-security.org/",
+          "deadlines": {
+            "submission": "2024-10-24T23:59:00-12:00"
+          },
+          "sources": [
+            "https://eurosp2025.ieee-security.org/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026",
+          "label": "2026",
+          "url": "https://eurosp2026.ieee-security.org/",
+          "deadlines": {
+            "submission": "2025-11-20T23:59:00-12:00"
+          },
+          "sources": [
+            "https://eurosp2026.ieee-security.org/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027",
+          "label": "2027",
+          "url": "https://eurosp2027.ieee-security.org/",
+          "location": "Madrid, Spain",
+          "deadlines": {
+            "registration": "2026-11-25T23:59:00-12:00",
+            "submission": "2026-12-02T23:59:00-12:00",
+            "early-reject": "2027-01-28T23:59:00-12:00",
+            "rebuttal": "2027-03-01T23:59:00-12:00",
+            "notification": "2027-03-18T23:59:00-12:00",
+            "camera-ready": "2027-04-15T23:59:00-12:00"
+          },
+          "notes": "Rebuttal period: February 24–March 1, 2027. The camera-ready date is tentative.",
+          "sources": [
+            "https://eurosp2027.ieee-security.org/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2028",
+          "label": "2028",
+          "deadlines": {
+            "submission-projected": "2027-12-01"
+          },
+          "sources": [
+            "https://eurosp2025.ieee-security.org/cfp.html",
+            "https://eurosp2026.ieee-security.org/cfp.html",
+            "https://eurosp2027.ieee-security.org/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "cic",
+      "shortName": "CiC",
+      "name": "CiC",
+      "description": "The new IACR journal",
+      "url": "https://cic.iacr.org/",
+      "editions": [
+        {
+          "id": "2025-issue-1",
+          "label": "2025 · Issue 1",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission": "2025-01-13"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2025-issue-2",
+          "label": "2025 · Issue 2",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission": "2025-04-07"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2025-issue-3",
+          "label": "2025 · Issue 3",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission": "2025-07-07"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2025-issue-4",
+          "label": "2025 · Issue 4",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission": "2025-10-07"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-issue-1",
+          "label": "2026 · Issue 1",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission": "2026-02-02",
+            "rebuttal": "2026-03-13",
+            "notification": "2026-03-31",
+            "camera-ready": "2026-04-24"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-issue-2",
+          "label": "2026 · Issue 2",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission": "2026-05-04",
+            "rebuttal": "2026-06-12",
+            "notification": "2026-06-30",
+            "camera-ready": "2026-07-24"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-issue-3",
+          "label": "2026 · Issue 3",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission": "2026-07-27",
+            "rebuttal": "2026-09-04",
+            "notification": "2026-09-22",
+            "camera-ready": "2026-10-16"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-issue-4",
+          "label": "2026 · Issue 4",
+          "url": "https://cic.iacr.org/page/callforpapers",
+          "deadlines": {
+            "submission": "2026-10-26T23:59:00-12:00",
+            "rebuttal": "2026-12-04",
+            "notification": "2026-12-22",
+            "camera-ready": "2027-01-15"
+          },
+          "sources": [
+            "https://cic.iacr.org/",
+            "https://cic.iacr.org/page/callforpapers"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-issue-1",
+          "label": "2027 · Issue 1",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission-projected": "2027-02-01"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-issue-2",
+          "label": "2027 · Issue 2",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission-projected": "2027-05-03"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-issue-3",
+          "label": "2027 · Issue 3",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission-projected": "2027-07-26"
+          },
+          "sources": [
+            "https://cic.iacr.org/"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-issue-4",
+          "label": "2027 · Issue 4",
+          "url": "https://cic.iacr.org/",
+          "deadlines": {
+            "submission-projected": "2027-10-25"
+          },
+          "sources": [
+            "https://cic.iacr.org/",
+            "https://cic.iacr.org/page/callforpapers"
+          ],
+          "verifiedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "sp",
+      "shortName": "S&P",
+      "name": "S&P",
+      "alternativeName": "Oakland",
+      "url": "https://sp2027.ieee-security.org/",
+      "editions": [
+        {
+          "id": "2025-round-1",
+          "label": "2025 · Round 1",
+          "url": "https://sp2025.ieee-security.org/",
+          "deadlines": {
+            "submission": "2024-06-06T23:59:59-12:00"
+          },
+          "sources": [
+            "https://sp2025.ieee-security.org/cfpapers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2025-round-2",
+          "label": "2025 · Round 2",
+          "url": "https://sp2025.ieee-security.org/",
+          "deadlines": {
+            "submission": "2024-11-14T23:59:59-12:00"
+          },
+          "sources": [
+            "https://sp2025.ieee-security.org/cfpapers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-round-1",
+          "label": "2026 · Round 1",
+          "url": "https://sp2026.ieee-security.org/",
+          "deadlines": {
+            "submission": "2025-06-05T23:59:59-12:00"
+          },
+          "sources": [
+            "https://sp2026.ieee-security.org/cfpapers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2026-round-2",
+          "label": "2026 · Round 2",
+          "url": "https://sp2026.ieee-security.org/",
+          "deadlines": {
+            "submission": "2025-11-13T23:59:59-12:00"
+          },
+          "sources": [
+            "https://sp2026.ieee-security.org/cfpapers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-round-1",
+          "label": "2027 · Round 1",
+          "url": "https://sp2027.ieee-security.org/",
+          "location": "Montreal, Canada",
+          "deadlines": {
+            "registration": "2026-06-04T23:59:59-12:00",
+            "submission": "2026-06-11T23:59:59-12:00",
+            "early-reject": "2026-07-27T23:59:59-12:00",
+            "rebuttal": "2026-08-27T23:59:59-12:00",
+            "notification": "2026-09-11T23:59:59-12:00",
+            "camera-ready": "2026-10-16T23:59:59-12:00"
+          },
+          "notes": "The rebuttal deadline is for the initial text response. For papers assigned interactive rebuttal, the revised manuscript is due September 3, 2026 at 23:59:59 AoE.",
+          "sources": [
+            "https://sp2027.ieee-security.org/cfpapers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2027-round-2",
+          "label": "2027 · Round 2",
+          "url": "https://sp2027.ieee-security.org/",
+          "location": "Montreal, Canada",
+          "deadlines": {
+            "registration": "2026-11-10T23:59:59-12:00",
+            "submission": "2026-11-17T23:59:59-12:00",
+            "early-reject": "2027-01-18T23:59:59-12:00",
+            "rebuttal": "2027-02-16T23:59:59-12:00",
+            "notification": "2027-03-05T23:59:59-12:00",
+            "camera-ready": "2027-04-08T23:59:59-12:00"
+          },
+          "notes": "The rebuttal deadline is for the initial text response. For papers assigned interactive rebuttal, the revised manuscript is due February 26, 2027 at 23:59:59 AoE.",
+          "sources": [
+            "https://sp2027.ieee-security.org/cfpapers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2028-round-1",
+          "label": "2028 · Round 1",
+          "deadlines": {
+            "submission-projected": "2027-06-10"
+          },
+          "sources": [
+            "https://sp2025.ieee-security.org/cfpapers.html",
+            "https://sp2026.ieee-security.org/cfpapers.html",
+            "https://sp2027.ieee-security.org/cfpapers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2028-round-2",
+          "label": "2028 · Round 2",
+          "deadlines": {
+            "submission-projected": "2027-11-16"
+          },
+          "sources": [
+            "https://sp2025.ieee-security.org/cfpapers.html",
+            "https://sp2026.ieee-security.org/cfpapers.html",
+            "https://sp2027.ieee-security.org/cfpapers.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}
