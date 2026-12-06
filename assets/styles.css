@@ -1564,6 +1564,10 @@ main {
   text-align: left;
 }
 
+.history-date:disabled {
+  opacity: 1;
+}
+
 .history-date:not(:disabled):hover {
   text-decoration: underline;
   text-underline-offset: 3px;

@@ -8,6 +8,30 @@
       "url": "https://crypto.iacr.org/",
       "editions": [
         {
+          "id": "2022",
+          "label": "2022",
+          "url": "https://crypto.iacr.org/2022/",
+          "deadlines": {
+            "submission": "2022-02-16T23:59:00-12:00"
+          },
+          "sources": [
+            "https://crypto.iacr.org/2022/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2023",
+          "label": "2023",
+          "url": "https://crypto.iacr.org/2023/",
+          "deadlines": {
+            "submission": "2023-02-16T18:00:00-05:00"
+          },
+          "sources": [
+            "https://crypto.iacr.org/2023/importantdates.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
           "id": "2024",
           "label": "2024",
           "url": "https://crypto.iacr.org/2024/",
@@ -56,9 +80,12 @@
             "submission-projected": "2027-02-11"
           },
           "sources": [
+            "https://crypto.iacr.org/2022/callforpapers.php",
+            "https://crypto.iacr.org/2023/importantdates.php",
             "https://crypto.iacr.org/2024/papersubmission.php",
             "https://crypto.iacr.org/2025/callforpapers.php",
-            "https://crypto.iacr.org/2026/callforpapers.php"
+            "https://crypto.iacr.org/2026/callforpapers.php",
+            "https://crypto.iacr.org/2027/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06"
         }
@@ -70,6 +97,42 @@
       "name": "Eurocrypt",
       "url": "https://eurocrypt.iacr.org/",
       "editions": [
+        {
+          "id": "2022",
+          "label": "2022",
+          "url": "https://eurocrypt.iacr.org/2022/",
+          "deadlines": {
+            "submission": "2021-10-01T16:00:00+02:00"
+          },
+          "sources": [
+            "https://eurocrypt.iacr.org/2022/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2023",
+          "label": "2023",
+          "url": "https://eurocrypt.iacr.org/2023/",
+          "deadlines": {
+            "submission": "2022-10-06T23:59:59-12:00"
+          },
+          "sources": [
+            "https://eurocrypt.iacr.org/2023/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://eurocrypt.iacr.org/2024/",
+          "deadlines": {
+            "submission": "2023-10-06"
+          },
+          "sources": [
+            "https://eurocrypt.iacr.org/2024/json/metadata.json"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
         {
           "id": "2025",
           "label": "2025",
@@ -115,9 +178,12 @@
           "id": "2028",
           "label": "2028",
           "deadlines": {
-            "submission-projected": "2027-09-16"
+            "submission-projected": "2027-10-01"
           },
           "sources": [
+            "https://eurocrypt.iacr.org/2022/callforpapers.php",
+            "https://eurocrypt.iacr.org/2023/callforpapers.php",
+            "https://eurocrypt.iacr.org/2024/json/metadata.json",
             "https://eurocrypt.iacr.org/2025/callforpapers.php",
             "https://eurocrypt.iacr.org/2026/callforpapers.php",
             "https://eurocrypt.iacr.org/2027/callforpapers.php"
@@ -132,6 +198,42 @@
       "name": "Asiacrypt",
       "url": "https://asiacrypt.iacr.org/",
       "editions": [
+        {
+          "id": "2022",
+          "label": "2022",
+          "url": "https://asiacrypt.iacr.org/2022/",
+          "deadlines": {
+            "submission": "2022-05-27T11:59:00Z"
+          },
+          "sources": [
+            "https://asiacrypt.iacr.org/2022/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2023",
+          "label": "2023",
+          "url": "https://asiacrypt.iacr.org/2023/",
+          "deadlines": {
+            "submission": "2023-05-26T11:59:00Z"
+          },
+          "sources": [
+            "https://asiacrypt.iacr.org/2023/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://asiacrypt.iacr.org/2024/",
+          "deadlines": {
+            "submission": "2024-05-26T11:59:00Z"
+          },
+          "sources": [
+            "https://asiacrypt.iacr.org/2024/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
         {
           "id": "2025",
           "label": "2025",
@@ -166,9 +268,12 @@
           "label": "2027",
           "location": "Nagoya, Japan",
           "deadlines": {
-            "submission-projected": "2027-05-20"
+            "submission-projected": "2027-05-28"
           },
           "sources": [
+            "https://asiacrypt.iacr.org/2022/callforpapers.php",
+            "https://asiacrypt.iacr.org/2023/callforpapers.php",
+            "https://asiacrypt.iacr.org/2024/callforpapers.php",
             "https://asiacrypt.iacr.org/2025/callforpapers.php",
             "https://asiacrypt.iacr.org/2026/callforpapers.php",
             "https://iacr.org/events/"
@@ -392,7 +497,7 @@
           "id": "2028-round-1",
           "label": "2028 · Round 1",
           "deadlines": {
-            "submission-projected": "2027-06-10"
+            "submission-projected": "2027-06-03"
           },
           "sources": [
             "https://sp2025.ieee-security.org/cfpapers.html",
@@ -405,7 +510,7 @@
           "id": "2028-round-2",
           "label": "2028 · Round 2",
           "deadlines": {
-            "submission-projected": "2027-11-16"
+            "submission-projected": "2027-11-11"
           },
           "sources": [
             "https://sp2025.ieee-security.org/cfpapers.html",
@@ -422,6 +527,18 @@
       "name": "EuroS&P",
       "url": "https://eurosp2027.ieee-security.org/",
       "editions": [
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://eurosp2024.ieee-security.org/",
+          "deadlines": {
+            "submission": "2023-11-02"
+          },
+          "sources": [
+            "https://eurosp2024.ieee-security.org/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
         {
           "id": "2025",
           "label": "2025",
@@ -469,9 +586,10 @@
           "id": "2028",
           "label": "2028",
           "deadlines": {
-            "submission-projected": "2027-12-01"
+            "submission-projected": "2027-11-26"
           },
           "sources": [
+            "https://eurosp2024.ieee-security.org/cfp.html",
             "https://eurosp2025.ieee-security.org/cfp.html",
             "https://eurosp2026.ieee-security.org/cfp.html",
             "https://eurosp2027.ieee-security.org/cfp.html"
@@ -486,6 +604,30 @@
       "name": "Financial Crypto",
       "url": "https://ifca.ai/",
       "editions": [
+        {
+          "id": "2023",
+          "label": "2023",
+          "url": "https://fc23.ifca.ai/",
+          "deadlines": {
+            "submission": "2022-10-19T23:59:00-12:00"
+          },
+          "sources": [
+            "https://fc23.ifca.ai/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://fc24.ifca.ai/",
+          "deadlines": {
+            "submission": "2023-09-20T23:59:00-12:00"
+          },
+          "sources": [
+            "https://fc24.ifca.ai/cfp.html"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
         {
           "id": "2025",
           "label": "2025",
@@ -529,9 +671,11 @@
           "id": "2028",
           "label": "2028",
           "deadlines": {
-            "submission-projected": "2027-09-23"
+            "submission-projected": "2027-09-20"
           },
           "sources": [
+            "https://fc23.ifca.ai/cfp.html",
+            "https://fc24.ifca.ai/cfp.html",
             "https://fc25.ifca.ai/cfp.html",
             "https://fc26.ifca.ai/cfp.html",
             "https://fc27.ifca.ai/cfp.html"
@@ -626,7 +770,7 @@
           "id": "2028-round-1",
           "label": "2028 · Round 1",
           "deadlines": {
-            "submission-projected": "2027-09-23"
+            "submission-projected": "2027-09-24"
           },
           "sources": [
             "https://fordaysec.de/wp-content/uploads/2024/04/ACNS-2025-main-conference-CFP-4.pdf",
@@ -639,7 +783,7 @@
           "id": "2028-round-2",
           "label": "2028 · Round 2",
           "deadlines": {
-            "submission-projected": "2028-01-20"
+            "submission-projected": "2028-01-21"
           },
           "sources": [
             "https://fordaysec.de/wp-content/uploads/2024/04/ACNS-2025-main-conference-CFP-4.pdf",
@@ -656,6 +800,30 @@
       "name": "PKC",
       "url": "https://pkc.iacr.org/",
       "editions": [
+        {
+          "id": "2023",
+          "label": "2023",
+          "url": "https://pkc.iacr.org/2023/",
+          "deadlines": {
+            "submission": "2022-11-01"
+          },
+          "sources": [
+            "https://pkc.iacr.org/2023/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://pkc.iacr.org/2024/",
+          "deadlines": {
+            "submission": "2023-10-15T23:59:00-12:00"
+          },
+          "sources": [
+            "https://pkc.iacr.org/2024/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
         {
           "id": "2025",
           "label": "2025",
@@ -701,9 +869,11 @@
           "id": "2028",
           "label": "2028",
           "deadlines": {
-            "submission-projected": "2027-08-15"
+            "submission-projected": "2027-10-15"
           },
           "sources": [
+            "https://pkc.iacr.org/2023/callforpapers.php",
+            "https://pkc.iacr.org/2024/callforpapers.php",
             "https://pkc.iacr.org/2025/callforpapers.php",
             "https://pkc.iacr.org/2026/callforpapers.php",
             "https://pkc.iacr.org/2027/callforpapers.php"
@@ -718,6 +888,42 @@
       "name": "TCC",
       "url": "https://tcc.iacr.org/",
       "editions": [
+        {
+          "id": "2022",
+          "label": "2022",
+          "url": "https://tcc.iacr.org/2022/",
+          "deadlines": {
+            "submission": "2022-05-24T21:59:59Z"
+          },
+          "sources": [
+            "https://tcc.iacr.org/2022/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2023",
+          "label": "2023",
+          "url": "https://tcc.iacr.org/2023/",
+          "deadlines": {
+            "submission": "2023-06-01T15:00:00-04:00"
+          },
+          "sources": [
+            "https://tcc.iacr.org/2023/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://tcc.iacr.org/2024/",
+          "deadlines": {
+            "submission": "2024-05-20T20:00:00+02:00"
+          },
+          "sources": [
+            "https://tcc.iacr.org/2024/callforpapers.php"
+          ],
+          "verifiedOn": "2026-12-06"
+        },
         {
           "id": "2025",
           "label": "2025",
@@ -749,9 +955,12 @@
           "id": "2027",
           "label": "2027",
           "deadlines": {
-            "submission-projected": "2027-05-18"
+            "submission-projected": "2027-05-25"
           },
           "sources": [
+            "https://tcc.iacr.org/2022/callforpapers.php",
+            "https://tcc.iacr.org/2023/callforpapers.php",
+            "https://tcc.iacr.org/2024/callforpapers.php",
             "https://tcc.iacr.org/2025/",
             "https://tcc.iacr.org/2026/callforpapers.php"
           ],
@@ -883,7 +1092,8 @@
             "submission-projected": "2027-02-01"
           },
           "sources": [
-            "https://cic.iacr.org/"
+            "https://cic.iacr.org/",
+            "https://cic.iacr.org/page/callforpapers"
           ],
           "verifiedOn": "2026-12-06"
         },
@@ -895,7 +1105,8 @@
             "submission-projected": "2027-05-03"
           },
           "sources": [
-            "https://cic.iacr.org/"
+            "https://cic.iacr.org/",
+            "https://cic.iacr.org/page/callforpapers"
           ],
           "verifiedOn": "2026-12-06"
         },
@@ -907,7 +1118,8 @@
             "submission-projected": "2027-07-26"
           },
           "sources": [
-            "https://cic.iacr.org/"
+            "https://cic.iacr.org/",
+            "https://cic.iacr.org/page/callforpapers"
           ],
           "verifiedOn": "2026-12-06"
         },
