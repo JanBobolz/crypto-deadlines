@@ -44,7 +44,8 @@ Conference data lives in [`data/conferences.json`](data/conferences.json), organ
 | Venue or edition `url` | Optional website for that venue or edition, independently. |
 | Venue `alternativeName` | Optional alternative name or nickname, e.g. `"Oakland"` for S&P. |
 | Venue `description` | Optional short description of the venue. |
-| Edition `location`, `notes` | Optional descriptive strings. |
+| Edition `location`, `notes` | Optional descriptive strings displayed on the website. |
+| Edition `internal-notes` | Optional maintenance text available in the JSON and omitted from the website interface. |
 | Edition `sources`, `verifiedOn` | Optional source URL array and verification date (`YYYY-MM-DD`). |
 
 Use `name` for what people commonly call the venue, rather than its long official title. It is often the same as `shortName`; `shortName` can be shorter, for example `"shortName": "AC"` and `"name": "Asiacrypt"`.

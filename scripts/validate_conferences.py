@@ -99,9 +99,9 @@ def validate(data):
         for j, edition in enumerate(venue['editions']):
             edition_path = f'{path}.editions[{j}]'
             object_fields(edition, {'id', 'label', 'deadlines'},
-                          {'url', 'location', 'notes', 'sources', 'verifiedOn'}, edition_path)
+                          {'url', 'location', 'notes', 'internal-notes', 'sources', 'verifiedOn'}, edition_path)
             unique_id(edition['id'], edition_ids, f'{edition_path}.id')
-            for field in ('label', 'location', 'notes'):
+            for field in ('label', 'location', 'notes', 'internal-notes'):
                 if field in edition:
                     text(edition[field], f'{edition_path}.{field}')
             if 'url' in edition:

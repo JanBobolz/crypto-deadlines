@@ -43,6 +43,7 @@ class ConferenceValidationTests(unittest.TestCase):
         self.venue.update(alternativeName='Another name', description='A conference',
                           url='https://example.org/')
         self.edition.update(sources=['https://example.org/cfp'], verifiedOn='2026-12-06')
+        self.edition['internal-notes'] = 'Estimate based on the last three editions.'
         self.edition['deadlines']['submission-projected'] = '2027-02-11'
         validate(self.data)
 
@@ -54,6 +55,7 @@ class ConferenceValidationTests(unittest.TestCase):
             (self.venue, 'url', 'javascript:alert(1)', '$.venues[0].url'),
             (self.edition, 'sources', 'https://example.org/', '$.venues[0].editions[0].sources'),
             (self.edition, 'verifiedOn', '2026-02-29', '$.venues[0].editions[0].verifiedOn'),
+            (self.edition, 'internal-notes', '', '$.venues[0].editions[0].internal-notes'),
             (self.edition, 'deadlines', {'submision': '2027-01-01'}, '$.venues[0].editions[0].deadlines'),
             (self.edition, 'deadlines', {'submission': None}, '$.venues[0].editions[0].deadlines.submission'),
             (self.edition, 'deadlines', {'submission': '2027-01-01', 'submission-projected': '2027-01-02'},

@@ -4,7 +4,9 @@ Maintain deadline data in `data/conferences.json`. For site development, archite
 
 ## Sources and dates
 
-Use official conference sources when adding or changing dates. Retain source URLs in edition `sources` and the date checked in `verifiedOn`. Check the visible official call before promoting a forecast to confirmed; unfinished page metadata is not an announcement. Record any source caveats briefly in the relevant edition's `notes`.
+Use official conference sources when adding or changing dates. Retain source URLs in edition `sources` and the date checked in `verifiedOn`. Check the visible official call before promoting a forecast to confirmed; unfinished page metadata is not an announcement.
+
+Use the edition's `internal-notes` for maintenance context, including how an estimate was derived, which historical dates were excluded, and what to recheck on an official site. Record discrepancies such as stale deadline tables, inconsistent dates, or differences between the visible call and its metadata. The website does not display `internal-notes`, but the field is accessible in the public JSON. Use `notes` for information readers need, such as a tentative date or an additional review-stage deadline.
 
 Never infer a precise time from a date-only announcement, copy deadlines into another year as confirmed, or substitute an aggregator's prediction for a confirmed submission. Omit unknown values; an edition can have empty `deadlines`. Encode explicitly announced AoE end-of-day times with the UTC−12 offset; an AoE designation without a clock time stays date-only.
 
@@ -16,13 +18,13 @@ Preserve stable venue and edition IDs because preferences reference them. Use co
 
 Estimates are manually reviewed planning anchors within a likely seasonal window, not announced deadlines or promises that a deadline cannot be earlier.
 
-- Put estimates only in `submission-projected`, with historical source URLs in `sources` and a brief explanation in the edition's `notes`. Keep conference-specific evidence, caveats, and exceptions in the JSON rather than this guide.
+- Put estimates only in `submission-projected`, with historical source URLs in `sources` and a brief explanation in the edition's `internal-notes`.
 - Compare month/day in the submission year, independently of the conference edition year. Match rounds and journal issues, and do not combine incompatible review-cycle formats. Never use projections as input history for later estimates.
 - Start with the median month/day of comparable confirmed submissions, using several recent editions when available. Do not copy the latest date forward 52 weeks or extrapolate year-to-year movement.
 - A lone move does not establish a new schedule. Favor a recent cluster over older dates only when multiple comparable submissions support it; consider conference timing and changes affecting an entire journal volume.
 - If a strict majority of comparable dates share a weekday, use the occurrence of that weekday nearest the median (earlier if equally near). Otherwise retain the median calendar date, moving a weekend estimate back to Friday. These adjustments choose a readable anchor; they do not establish an announced weekday rule.
-- Do not anticipate an unannounced deadline extension or invent estimated times. Preserve explicitly requested external forecasts and their supplied times only when the exception and source are documented in the edition's `notes` and `sources`.
-- Replace projections with confirmed submissions when official dates appear, updating the sources, verification date, and notes accordingly.
+- Do not anticipate an unannounced deadline extension or invent estimated times. Preserve explicitly requested external forecasts and their supplied times only when the exception and source are documented in the edition's `internal-notes` and `sources`.
+- Replace projections with confirmed submissions when official dates appear. Update the sources and verification date, and remove superseded estimation notes from `internal-notes`.
 
 ## Validating updates
 

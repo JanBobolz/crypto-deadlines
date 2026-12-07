@@ -88,7 +88,7 @@
             "https://crypto.iacr.org/2027/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: 2022–2026 median February 13, adjusted to the nearest Thursday (3/5 deadlines). The visible 2027 call still says dates will be announced; ignore unfinished metadata dates."
+          "internal-notes": "Estimate: 2022–2026 median February 13, adjusted to the nearest Thursday (3/5 deadlines). The visible 2027 call still says dates will be announced; ignore unfinished metadata dates."
         }
       ]
     },
@@ -133,7 +133,7 @@
             "https://eurocrypt.iacr.org/2024/json/metadata.json"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Historical submission date retained from official metadata; current pages no longer list it."
+          "internal-notes": "Historical submission date retained from official metadata; current pages no longer list it."
         },
         {
           "id": "2025",
@@ -146,7 +146,7 @@
             "https://eurocrypt.iacr.org/2025/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "The call specifies AoE without a clock time; submission remains date-only."
+          "internal-notes": "The call specifies AoE without a clock time; submission remains date-only."
         },
         {
           "id": "2026",
@@ -192,7 +192,7 @@
             "https://eurocrypt.iacr.org/2027/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: 2022–2027 median October 2, moved from Saturday to Friday. Five of six deadlines support early October; the lone September date does not establish a new schedule."
+          "internal-notes": "Estimate: 2022–2027 median October 2, moved from Saturday to Friday. Five of six deadlines support early October; the lone September date does not establish a new schedule."
         }
       ]
     },
@@ -283,7 +283,7 @@
             "https://iacr.org/events/"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: 2022–2026 median May 26, adjusted to the nearest Friday (3/5 deadlines); four of five fall in May 21–27."
+          "internal-notes": "Estimate: 2022–2026 median May 26, adjusted to the nearest Friday (3/5 deadlines); four of five fall in May 21–27."
         }
       ]
     },
@@ -388,7 +388,7 @@
             "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
+          "internal-notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
         },
         {
           "id": "2027-round-2",
@@ -403,7 +403,7 @@
             "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
+          "internal-notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
         }
       ]
     },
@@ -512,7 +512,7 @@
             "https://sp2027.ieee-security.org/cfpapers.html"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: 2025–2027 round median June 6, adjusted to Thursday (3/3 deadlines). Excludes the incompatible three-cycle 2024 edition."
+          "internal-notes": "Estimate: 2025–2027 round median June 6, adjusted to Thursday (3/3 deadlines). Excludes the incompatible three-cycle 2024 edition."
         },
         {
           "id": "2028-round-2",
@@ -526,7 +526,7 @@
             "https://sp2027.ieee-security.org/cfpapers.html"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: 2025–2027 round median November 14, adjusted to Thursday (2/3 deadlines). The latest Tuesday alone does not establish a new weekday."
+          "internal-notes": "Estimate: 2025–2027 round median November 14, adjusted to Thursday (2/3 deadlines). The latest Tuesday alone does not establish a new weekday."
         }
       ]
     },
@@ -604,7 +604,7 @@
             "https://eurosp2027.ieee-security.org/cfp.html"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: November 26 midpoint of the two latest deadlines (November 20 and December 2), favoring their later cluster over older October/early-November dates. Early December remains plausible."
+          "internal-notes": "Estimate: November 26 midpoint of the two latest deadlines (November 20 and December 2), favoring their later cluster over older October/early-November dates. Early December remains plausible."
         }
       ]
     },
@@ -693,7 +693,7 @@
             "https://fc27.ifca.ai/cfp.html"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: September 20 median for the early-spring 2024/2026/2027 conferences, using final extended deadlines. Revisit October if the conference returns to April/May; 2028 conference dates are unannounced."
+          "internal-notes": "Estimate: September 20 median for the early-spring 2024/2026/2027 conferences, using final extended deadlines. Revisit October if the conference returns to April/May; 2028 conference dates are unannounced."
         }
       ]
     },
@@ -791,7 +791,7 @@
             "https://acns2027.isg.rhul.ac.uk/calls/papers/"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: September 25 midpoint of the two latest corresponding deadlines (September 26/24), moved from Saturday to Friday. Their late-September cluster outweighs the older September 9 date."
+          "internal-notes": "Estimate: September 25 midpoint of the two latest corresponding deadlines (September 26/24), moved from Saturday to Friday. Their late-September cluster outweighs the older September 9 date."
         },
         {
           "id": "2028-round-2",
@@ -805,7 +805,7 @@
             "https://acns2027.isg.rhul.ac.uk/calls/papers/"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: January 22 midpoint of the two latest corresponding deadlines (January 23/21), moved from Saturday to Friday. Their later-January cluster outweighs the older January 13 date."
+          "internal-notes": "Estimate: January 22 midpoint of the two latest corresponding deadlines (January 23/21), moved from Saturday to Friday. Their later-January cluster outweighs the older January 13 date."
         }
       ]
     },
@@ -826,7 +826,7 @@
             "https://pkc.iacr.org/2023/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Submission announced as a date only; no time inferred."
+          "internal-notes": "Submission announced as a date only; no time inferred."
         },
         {
           "id": "2024",
@@ -863,7 +863,7 @@
             "https://pkc.iacr.org/2026/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Submission announced as a date only; no time inferred."
+          "internal-notes": "Submission announced as a date only; no time inferred."
         },
         {
           "id": "2027",
@@ -896,7 +896,7 @@
             "https://pkc.iacr.org/2027/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Low-confidence estimate: 2023–2027 median October 16, moved from Saturday to Friday. The lone August deadline coincided with a March conference; August remains possible if that timing repeats. 2028 conference dates are unannounced."
+          "internal-notes": "Low-confidence estimate: 2023–2027 median October 16, moved from Saturday to Friday. The lone August deadline coincided with a March conference; August remains possible if that timing repeats. 2028 conference dates are unannounced."
         }
       ]
     },
@@ -968,7 +968,7 @@
             "https://tcc.iacr.org/2026/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Submission announced as a date only; no time inferred."
+          "internal-notes": "Submission announced as a date only; no time inferred."
         },
         {
           "id": "2027",
@@ -984,7 +984,7 @@
             "https://tcc.iacr.org/2026/callforpapers.php"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: 2022–2026 median May 24, adjusted to the nearest Tuesday (3/5 deadlines); alternating earlier/later dates support late May rather than continued movement earlier."
+          "internal-notes": "Estimate: 2022–2026 median May 24, adjusted to the nearest Tuesday (3/5 deadlines); alternating earlier/later dates support late May rather than continued movement earlier."
         }
       ]
     },
@@ -1116,7 +1116,7 @@
             "https://cic.iacr.org/page/callforpapers"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: first Monday of February, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
+          "internal-notes": "Estimate: first Monday of February, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
           "id": "2027-issue-2",
@@ -1130,7 +1130,7 @@
             "https://cic.iacr.org/page/callforpapers"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: first Monday of May, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
+          "internal-notes": "Estimate: first Monday of May, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
           "id": "2027-issue-3",
@@ -1144,7 +1144,7 @@
             "https://cic.iacr.org/page/callforpapers"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: last Monday of July, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
+          "internal-notes": "Estimate: last Monday of July, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
           "id": "2027-issue-4",
@@ -1158,7 +1158,7 @@
             "https://cic.iacr.org/page/callforpapers"
           ],
           "verifiedOn": "2026-12-06",
-          "notes": "Estimate: last Monday of October, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
+          "internal-notes": "Estimate: last Monday of October, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         }
       ]
     },
@@ -1390,7 +1390,7 @@
             "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: Tuesday nearest the Cycle 1 median of August 26. The two latest Cycle 1 deadlines both fell on Tuesday in late August."
+          "internal-notes": "Estimate: Tuesday nearest the Cycle 1 median of August 26. The two latest Cycle 1 deadlines both fell on Tuesday in late August."
         }
       ]
     },
@@ -1529,7 +1529,7 @@
             "https://www.ieee-security.org/TC/CSF2027/cfp.html"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: midpoint of the July 24 and August 3 Summer cycle submissions. The 2025 edition used an earlier Spring cycle."
+          "internal-notes": "Estimate: midpoint of the July 24 and August 3 Summer cycle submissions. The 2025 edition used an earlier Spring cycle."
         },
         {
           "id": "2028-fall-cycle",
@@ -1544,7 +1544,7 @@
             "https://www.ieee-security.org/TC/CSF2027/cfp.html"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: Thursday nearest the October 9 median of the three most recent Fall cycle submissions."
+          "internal-notes": "Estimate: Thursday nearest the October 9 median of the three most recent Fall cycle submissions."
         }
       ]
     },
@@ -1698,7 +1698,7 @@
             "https://ciencias.medellin.unal.edu.co/eventos/latincrypt/images/CFP_2025_may_10th.pdf"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: the original May and June deadlines of the two prior biennial editions point to late May. The 2023 and 2025 extensions are excluded. The series archive was unavailable at verification."
+          "internal-notes": "Estimate: the original May and June deadlines of the two prior biennial editions point to late May. The 2023 and 2025 extensions are excluded. The series archive was unavailable at verification."
         }
       ]
     },
@@ -1757,7 +1757,7 @@
             "https://www.ares-conference.eu/submission-guidelines"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "The main call retains the 2026 deadlines beneath its updated 2027 heading."
+          "internal-notes": "The main call retains the 2026 deadlines beneath its updated 2027 heading."
         },
         {
           "id": "2027",
@@ -1773,7 +1773,7 @@
             "https://www.ares-conference.eu/open-calls/"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: midpoint of the original February 28 (2024) and March 9 (2026) deadlines. The 2025 site gives the extended date only. The 2027 call still displays the 2026 deadline table."
+          "internal-notes": "Estimate: midpoint of the original February 28 (2024) and March 9 (2026) deadlines. The 2025 site gives the extended date only. The 2027 call still displays the 2026 deadline table."
         }
       ]
     },
@@ -1899,7 +1899,7 @@
             "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: Wednesday nearest April 23, the median of the three latest Summer cycle submissions."
+          "internal-notes": "Estimate: Wednesday nearest April 23, the median of the three latest Summer cycle submissions."
         },
         {
           "id": "2028-fall-cycle",
@@ -1914,7 +1914,7 @@
             "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: Wednesday nearest August 6, the median of the three latest Fall cycle submissions."
+          "internal-notes": "Estimate: Wednesday nearest August 6, the median of the three latest Fall cycle submissions."
         }
       ]
     },
@@ -1954,7 +1954,8 @@
             "https://conference.wsu.edu/ct-rsa-2026/"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "The decision date was tentative. The camera-ready date is omitted because the official call gives January 10, 2025, before submission."
+          "notes": "The decision date was tentative.",
+          "internal-notes": "The camera-ready date is omitted because the official call gives January 10, 2025, before submission."
         },
         {
           "id": "2027",
@@ -1985,7 +1986,7 @@
             "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: median of the original October 15, October 24 and October 22 submission dates. The 2025 extension is excluded."
+          "internal-notes": "Estimate: median of the original October 15, October 24 and October 22 submission dates. The 2025 extension is excluded."
         }
       ]
     },
@@ -2189,7 +2190,7 @@
             "https://petsymposium.org/cfp27.php"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: the three latest PoPETs volumes all used May 31 for Issue 1."
+          "internal-notes": "Estimate: the three latest PoPETs volumes all used May 31 for Issue 1."
         },
         {
           "id": "2028-issue-2",
@@ -2204,7 +2205,7 @@
             "https://petsymposium.org/cfp27.php"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: the three latest PoPETs volumes all used August 31 for Issue 2."
+          "internal-notes": "Estimate: the three latest PoPETs volumes all used August 31 for Issue 2."
         },
         {
           "id": "2028-issue-3",
@@ -2219,7 +2220,7 @@
             "https://petsymposium.org/cfp27.php"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: the three latest PoPETs volumes all used November 30 for Issue 3."
+          "internal-notes": "Estimate: the three latest PoPETs volumes all used November 30 for Issue 3."
         }
       ]
     },
@@ -2276,7 +2277,8 @@
             "https://www.ieee-security.org/Calendar/cfps/cfp-CANS2026.html"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Paper submission was extended from June 10. The news update supersedes the original August 10 notification date and gives only an approximate date of August 12."
+          "notes": "Paper submission was extended from June 10.",
+          "internal-notes": "The news update supersedes the original August 10 notification date and gives only an approximate date of August 12."
         },
         {
           "id": "2027",
@@ -2291,7 +2293,7 @@
             "https://www.ieee-security.org/Calendar/cfps/cfp-CANS2026.html"
           ],
           "verifiedOn": "2026-12-07",
-          "notes": "Estimate: Friday before the April 17 median of the original April 14, April 17 and June 10 submission cutoffs. The 2025 value is the original cutoff for new submissions."
+          "internal-notes": "Estimate: Friday before the April 17 median of the original April 14, April 17 and June 10 submission cutoffs. The 2025 value is the original cutoff for new submissions."
         }
       ]
     }
