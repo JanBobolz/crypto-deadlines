@@ -696,6 +696,28 @@ months.forEach((month, index) => {
   monthSelect.append(option);
 });
 $('#timezone-label').textContent = `Times in ${Intl.DateTimeFormat().resolvedOptions().timeZone || 'your local timezone'}`;
+const icalDialog = $('#ical-dialog');
+const icalUrl = new URL('../conferences.ical', import.meta.url).href;
+$('#ical-link').href = icalUrl;
+$('#ical-link').textContent = icalUrl;
+$('#subscribe-ical').addEventListener('click', () => {
+  closeDetails();
+  $('#ical-copy-status').textContent = '';
+  icalDialog.showModal();
+});
+$('#copy-ical').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(icalUrl);
+    $('#ical-copy-status').textContent = 'Link copied.';
+  } catch {
+    $('#ical-copy-status').textContent = 'Could not copy the link. Select and copy the URL above.';
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents($('#ical-link'));
+    selection.removeAllRanges();
+    selection.addRange(range);
+  }
+});
 renderWeekdays();
 weekStartSelect.value = preferences.weekStartsOn;
 weekStartSelect.addEventListener('change', () => {
@@ -767,6 +789,7 @@ details.addEventListener('keydown', event => {
 document.addEventListener('focusin', event => { if (activeButton && !details.contains(event.target) && event.target !== activeButton) closeDetails(); });
 document.addEventListener('pointerdown', event => { if (!details.contains(event.target) && !event.target.closest('.event')) closeDetails(); });
 document.addEventListener('keydown', event => {
+  if (icalDialog.open) return;
   if (event.key === 'Escape') {
     if (!details.hidden) {
       closeDetails(true);

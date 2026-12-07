@@ -67,6 +67,7 @@
         </select>
         <div class="calendar-footer-links">
           <span id="timezone-label"></span>
+          <button id="subscribe-ical" type="button" aria-haspopup="dialog">Subscribe as iCal</button>
           <a href="https://github.com/JanBobolz/crypto-deadlines" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
@@ -86,5 +87,15 @@
     </section>
   </main>
   <aside id="event-details" class="event-details" role="dialog" aria-labelledby="details-title" hidden></aside>
+  <dialog id="ical-dialog" class="ical-dialog" aria-labelledby="ical-title" aria-describedby="ical-description">
+    <h2 id="ical-title">Subscribe as iCal</h2>
+    <p id="ical-description">Add this URL to your calendar app to subscribe to submission and registration deadlines, including estimated submissions.</p>
+    <a id="ical-link" href="conferences.ical">conferences.ical</a>
+    <div class="ical-actions">
+      <button id="copy-ical" type="button">Copy link</button>
+      <form method="dialog"><button type="submit">Close</button></form>
+    </div>
+    <p id="ical-copy-status" role="status" aria-live="polite"></p>
+  </dialog>
 </body>
 </html>

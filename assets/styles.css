@@ -1426,6 +1426,71 @@ main {
   color: var(--accent);
 }
 
+#subscribe-ical, .ical-dialog button {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 10px;
+  background: transparent;
+  color: var(--accent);
+}
+
+#subscribe-ical:hover, .ical-dialog button:hover {
+  background: var(--sub-bg);
+}
+
+.ical-dialog {
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fffaf6;
+  color: #49382e;
+  overflow: auto;
+}
+
+.ical-dialog::backdrop {
+  background: rgb(0 0 0 / 40%);
+}
+
+.ical-dialog h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.ical-dialog p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#ical-link {
+  display: block;
+  overflow-wrap: anywhere;
+  color: var(--accent);
+}
+
+.ical-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+#ical-copy-status {
+  margin-bottom: 0;
+}
+
+#ical-copy-status:empty {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .ical-dialog {
+    background: #211e1a;
+    color: #eee4da;
+  }
+}
+
 @media(max-width:600px) {
   .calendar-footer-links {
     margin-left: 0;
