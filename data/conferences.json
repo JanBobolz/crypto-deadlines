@@ -408,6 +408,121 @@
       ]
     },
     {
+      "id": "asiaccs",
+      "shortName": "AsiaCCS",
+      "name": "AsiaCCS",
+      "url": "https://asiaccs2027.cityu.edu.mo/",
+      "editions": [
+        {
+          "id": "2025-round-1",
+          "label": "2025 · Round 1",
+          "url": "https://asiaccs2025.hust.edu.vn/",
+          "location": "Hanoi, Vietnam",
+          "deadlines": {
+            "submission": "2024-09-20T23:59:00-12:00",
+            "early-reject": "2024-10-25",
+            "notification": "2024-12-13",
+            "camera-ready": "2025-01-11"
+          },
+          "sources": [
+            "https://asiaccs2025.hust.edu.vn/important-dates/"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-round-2",
+          "label": "2025 · Round 2",
+          "url": "https://asiaccs2025.hust.edu.vn/",
+          "location": "Hanoi, Vietnam",
+          "deadlines": {
+            "submission": "2025-01-20T23:59:00-12:00",
+            "early-reject": "2025-02-28",
+            "notification": "2025-04-19",
+            "camera-ready": "2025-05-25"
+          },
+          "sources": [
+            "https://asiaccs2025.hust.edu.vn/important-dates/"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-round-1",
+          "label": "2026 · Round 1",
+          "url": "https://asiaccs2026.cse.iitkgp.ac.in/",
+          "location": "Bangalore, India",
+          "deadlines": {
+            "submission": "2025-08-25T23:59:00-12:00",
+            "early-reject": "2025-10-01",
+            "rebuttal": "2025-10-30T23:59:00-12:00",
+            "notification": "2025-11-19",
+            "camera-ready": "2025-12-17"
+          },
+          "notes": "Rebuttal period: October 27–30, 2025 (AoE).",
+          "sources": [
+            "https://asiaccs2026.cse.iitkgp.ac.in/important-dates/"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-round-2",
+          "label": "2026 · Round 2",
+          "url": "https://asiaccs2026.cse.iitkgp.ac.in/",
+          "location": "Bangalore, India",
+          "deadlines": {
+            "submission": "2025-12-12T23:59:00-12:00",
+            "early-reject": "2026-01-21",
+            "rebuttal": "2026-02-19T23:59:00-12:00",
+            "notification": "2026-03-10",
+            "camera-ready": "2026-04-07"
+          },
+          "notes": "First-round major revisions are due February 10, 2026. Rebuttal period: February 16–19, 2026 (AoE).",
+          "sources": [
+            "https://asiaccs2026.cse.iitkgp.ac.in/important-dates/"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-round-1",
+          "label": "2027 · Round 1",
+          "url": "https://asiaccs2027.cityu.edu.mo/",
+          "location": "Macau, China",
+          "deadlines": {
+            "submission": "2026-08-21T23:59:00-12:00",
+            "early-reject": "2026-09-25T23:59:00-12:00",
+            "rebuttal": "2026-10-30T23:59:00-12:00",
+            "notification": "2026-11-13T23:59:00-12:00",
+            "camera-ready": "2026-12-11T23:59:00-12:00"
+          },
+          "notes": "All dates are AoE. Rebuttal period: October 26–30, 2026. Shepherded approval: December 4, 2026.",
+          "sources": [
+            "https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html",
+            "https://asiaccs2027.cityu.edu.mo/important-dates/index.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-round-2",
+          "label": "2027 · Round 2",
+          "url": "https://asiaccs2027.cityu.edu.mo/",
+          "location": "Macau, China",
+          "deadlines": {
+            "submission": "2026-12-11T23:59:00-12:00",
+            "early-reject": "2027-02-05T23:59:00-12:00",
+            "rebuttal": "2027-03-12T23:59:00-12:00",
+            "notification": "2027-03-31T23:59:00-12:00",
+            "camera-ready": "2027-05-07T23:59:00-12:00"
+          },
+          "notes": "All dates are AoE. First-round major revisions are due February 12, 2027 per the call for papers. Rebuttal period: March 8–12, 2027. Shepherded approval: April 21, 2027.",
+          "sources": [
+            "https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html",
+            "https://asiaccs2027.cityu.edu.mo/important-dates/index.html"
+          ],
+          "verifiedOn": "2026-12-07",
+          "internal-notes": "The important-dates page lists February 10 for first-round major revisions, while the call for papers lists February 12; use the call and recheck this discrepancy."
+        }
+      ]
+    },
+    {
       "id": "sp",
       "shortName": "S&P",
       "name": "S&P",
