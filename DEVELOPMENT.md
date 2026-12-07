@@ -18,10 +18,9 @@ Open http://127.0.0.1:8000. Use HTTP rather than opening `index.html` through `f
 
 Static resources live under `assets/` and `data/`; keep URLs relative so deployment at a subdomain root or under `/crypto-deadlines/` works. JavaScript imports are relative to the importing module, and the JSON fetch resolves from `import.meta.url`. Manifest icon URLs are relative to the manifest in `assets/`; keep its `start_url` and `scope` set to `../` so they resolve to the site root rather than the assets directory in either deployment.
 
-Run `python3 update.py` to first update the checkout with `git pull --ff-only`,
-then export all known submission, projected submission, and registration deadlines to
+Run `python3 update.py` to export all known submission, projected submission, and registration deadlines from local data to
 `conferences.ical` in the project root. The script uses only the Python standard
-library and stops if the pull or data validation fails. It works from any directory.
+library and stops if data loading or validation fails. It works from any directory.
 The generated calendar is ignored by Git. Date-only deadlines become all-day events;
 timed deadlines are converted to UTC. Descriptions link to the edition website when
 available and list the edition's other deadlines with their original dates and offsets.

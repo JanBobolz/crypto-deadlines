@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Pull conference data and export submission and registration deadlines to iCalendar."""
+"""Export local submission and registration deadlines to iCalendar."""
 
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-import subprocess
 import sys
 from uuid import NAMESPACE_URL, uuid5
 
@@ -110,11 +109,10 @@ def build_calendar(data):
 
 def main():
     try:
-        subprocess.run(['git', 'pull', '--ff-only'], cwd=ROOT, check=True)
         calendar = build_calendar(load_data(ROOT / 'data/conferences.json'))
         destination = ROOT / 'conferences.ical'
         destination.write_bytes(calendar)
-    except (OSError, ValueError, subprocess.CalledProcessError) as error:
+    except (OSError, ValueError) as error:
         print(f'Calendar export failed: {error}', file=sys.stderr)
         return 1
     print(f'Wrote {destination}')

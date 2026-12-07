@@ -1,7 +1,6 @@
 """Regression checks for calendar dates, encoding, identity, and update failures."""
 
 import copy
-import subprocess
 import unittest
 from unittest.mock import patch
 
@@ -82,24 +81,19 @@ class CalendarTests(unittest.TestCase):
         _, updated = self.export(changed)
         self.assertEqual(uids, [line for line in updated.split('\r\n') if line.startswith('UID:')])
 
-    def test_pull_precedes_loading_and_uses_project_root(self):
-        with patch.object(exporter.subprocess, 'run') as pull, \
-                patch.object(exporter, 'load_data', return_value=self.data) as load, \
+    def test_export_uses_project_root(self):
+        with patch.object(exporter, 'load_data', return_value=self.data) as load, \
                 patch.object(exporter.Path, 'write_bytes') as write, \
                 patch('builtins.print'):
-            load.side_effect = lambda path: (pull.assert_called_once_with(
-                ['git', 'pull', '--ff-only'], cwd=exporter.ROOT, check=True) or self.data)
             self.assertEqual(exporter.main(), 0)
             load.assert_called_once_with(exporter.ROOT / 'data/conferences.json')
             self.assertTrue(write.call_args.args[0].startswith(b'BEGIN:VCALENDAR\r\n'))
 
-    def test_failed_pull_leaves_existing_calendar_untouched(self):
-        with patch.object(exporter.subprocess, 'run', side_effect=subprocess.CalledProcessError(1, 'git')), \
-                patch.object(exporter, 'load_data') as load, \
+    def test_invalid_data_leaves_existing_calendar_untouched(self):
+        with patch.object(exporter, 'load_data', return_value={'schemaVersion': 1}), \
                 patch.object(exporter.Path, 'write_bytes') as write, \
                 patch('builtins.print'):
             self.assertEqual(exporter.main(), 1)
-            load.assert_not_called()
             write.assert_not_called()
 
 
