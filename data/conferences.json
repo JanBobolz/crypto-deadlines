@@ -87,7 +87,8 @@
             "https://crypto.iacr.org/2026/callforpapers.php",
             "https://crypto.iacr.org/2027/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: 2022–2026 median February 13, adjusted to the nearest Thursday (3/5 deadlines). The visible 2027 call still says dates will be announced; ignore unfinished metadata dates."
         }
       ]
     },
@@ -131,7 +132,8 @@
           "sources": [
             "https://eurocrypt.iacr.org/2024/json/metadata.json"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Historical submission date retained from official metadata; current pages no longer list it."
         },
         {
           "id": "2025",
@@ -143,7 +145,8 @@
           "sources": [
             "https://eurocrypt.iacr.org/2025/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "The call specifies AoE without a clock time; submission remains date-only."
         },
         {
           "id": "2026",
@@ -188,7 +191,8 @@
             "https://eurocrypt.iacr.org/2026/callforpapers.php",
             "https://eurocrypt.iacr.org/2027/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: 2022–2027 median October 2, moved from Saturday to Friday. Five of six deadlines support early October; the lone September date does not establish a new schedule."
         }
       ]
     },
@@ -278,7 +282,8 @@
             "https://asiacrypt.iacr.org/2026/callforpapers.php",
             "https://iacr.org/events/"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: 2022–2026 median May 26, adjusted to the nearest Friday (3/5 deadlines); four of five fall in May 21–27."
         }
       ]
     },
@@ -382,7 +387,8 @@
             "https://www.sigsac.org/ccs/CCS2027/cfp.html",
             "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
         },
         {
           "id": "2027-round-2",
@@ -396,7 +402,8 @@
             "https://www.sigsac.org/ccs/CCS2027/cfp.html",
             "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
         }
       ]
     },
@@ -504,7 +511,8 @@
             "https://sp2026.ieee-security.org/cfpapers.html",
             "https://sp2027.ieee-security.org/cfpapers.html"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: 2025–2027 round median June 6, adjusted to Thursday (3/3 deadlines). Excludes the incompatible three-cycle 2024 edition."
         },
         {
           "id": "2028-round-2",
@@ -517,7 +525,8 @@
             "https://sp2026.ieee-security.org/cfpapers.html",
             "https://sp2027.ieee-security.org/cfpapers.html"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: 2025–2027 round median November 14, adjusted to Thursday (2/3 deadlines). The latest Tuesday alone does not establish a new weekday."
         }
       ]
     },
@@ -594,7 +603,8 @@
             "https://eurosp2026.ieee-security.org/cfp.html",
             "https://eurosp2027.ieee-security.org/cfp.html"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: November 26 midpoint of the two latest deadlines (November 20 and December 2), favoring their later cluster over older October/early-November dates. Early December remains plausible."
         }
       ]
     },
@@ -626,7 +636,8 @@
           "sources": [
             "https://fc24.ifca.ai/cfp.html"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Final extended deadline, including the resolved Satoshi grace period."
         },
         {
           "id": "2025",
@@ -638,7 +649,8 @@
           "sources": [
             "https://fc25.ifca.ai/cfp.html"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Final extended deadline, including the resolved Satoshi grace period."
         },
         {
           "id": "2026",
@@ -680,7 +692,8 @@
             "https://fc26.ifca.ai/cfp.html",
             "https://fc27.ifca.ai/cfp.html"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: September 20 median for the early-spring 2024/2026/2027 conferences, using final extended deadlines. Revisit October if the conference returns to April/May; 2028 conference dates are unannounced."
         }
       ]
     },
@@ -777,7 +790,8 @@
             "https://acns2026.github.io/cfp.html",
             "https://acns2027.isg.rhul.ac.uk/calls/papers/"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: September 25 midpoint of the two latest corresponding deadlines (September 26/24), moved from Saturday to Friday. Their late-September cluster outweighs the older September 9 date."
         },
         {
           "id": "2028-round-2",
@@ -790,7 +804,8 @@
             "https://acns2026.github.io/cfp.html",
             "https://acns2027.isg.rhul.ac.uk/calls/papers/"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: January 22 midpoint of the two latest corresponding deadlines (January 23/21), moved from Saturday to Friday. Their later-January cluster outweighs the older January 13 date."
         }
       ]
     },
@@ -810,7 +825,8 @@
           "sources": [
             "https://pkc.iacr.org/2023/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Submission announced as a date only; no time inferred."
         },
         {
           "id": "2024",
@@ -846,7 +862,8 @@
           "sources": [
             "https://pkc.iacr.org/2026/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Submission announced as a date only; no time inferred."
         },
         {
           "id": "2027",
@@ -878,7 +895,8 @@
             "https://pkc.iacr.org/2026/callforpapers.php",
             "https://pkc.iacr.org/2027/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Low-confidence estimate: 2023–2027 median October 16, moved from Saturday to Friday. The lone August deadline coincided with a March conference; August remains possible if that timing repeats. 2028 conference dates are unannounced."
         }
       ]
     },
@@ -949,7 +967,8 @@
           "sources": [
             "https://tcc.iacr.org/2026/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Submission announced as a date only; no time inferred."
         },
         {
           "id": "2027",
@@ -964,7 +983,8 @@
             "https://tcc.iacr.org/2025/",
             "https://tcc.iacr.org/2026/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: 2022–2026 median May 24, adjusted to the nearest Tuesday (3/5 deadlines); alternating earlier/later dates support late May rather than continued movement earlier."
         }
       ]
     },
@@ -1095,7 +1115,8 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: first Monday of February, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
           "id": "2027-issue-2",
@@ -1108,7 +1129,8 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: first Monday of May, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
           "id": "2027-issue-3",
@@ -1121,7 +1143,8 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: last Monday of July, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
           "id": "2027-issue-4",
@@ -1134,7 +1157,8 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-06",
+          "notes": "Estimate: last Monday of October, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         }
       ]
     }
