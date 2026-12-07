@@ -3,7 +3,7 @@
   "venues": [
     {
       "id": "crypto",
-      "shortName": "C",
+      "shortName": "Crypto",
       "name": "Crypto",
       "url": "https://crypto.iacr.org/",
       "editions": [

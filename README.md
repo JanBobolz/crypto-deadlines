@@ -12,7 +12,7 @@ Conference data lives in [`data/conferences.json`](data/conferences.json), organ
   "venues": [
     {
       "id": "crypto",
-      "shortName": "C",
+      "shortName": "Crypto",
       "name": "Crypto",
       "url": "https://crypto.iacr.org/",
       "editions": [
