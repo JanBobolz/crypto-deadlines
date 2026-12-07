@@ -61,7 +61,10 @@
         <div id="load-state" class="load-state" role="status">Gathering the dates…</div>
       </div>
       <div class="calendar-footer">
-        <span><span class="today-key"></span>Today<span class="footer-divider">/</span>Hover to preview · select for details</span>
+        <select id="week-start" aria-label="First day of the week">
+          <option value="monday">Week starts on Monday</option>
+          <option value="sunday">Week starts on Sunday</option>
+        </select>
         <div class="calendar-footer-links">
           <span id="timezone-label"></span>
           <a href="https://github.com/JanBobolz/crypto-deadlines" target="_blank" rel="noopener noreferrer">GitHub</a>

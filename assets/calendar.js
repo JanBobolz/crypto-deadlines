@@ -63,18 +63,6 @@ export function parseDeadline(value) {
   return { date, day: dayKey(date), hasTime: !onlyDate, value };
 }
 
-export function firstWeekday(locale = 'en-GB') {
-  try {
-    const info = new Intl.Locale(locale);
-    const day = (info.getWeekInfo?.() || info.weekInfo)?.firstDay;
-    if (day) return day === 7 ? 0 : 1;
-    const region = info.maximize().region;
-    return ['US', 'CA', 'JP', 'PH', 'TW', 'HK', 'MX', 'BR', 'IL', 'KR'].includes(region) ? 0 : 1;
-  } catch {
-    return 1;
-  }
-}
-
 export function calendarRange(today = new Date(), weekStart = 1) {
   const current = localDay(today);
   const start = new Date(current.getFullYear() - 1, current.getMonth(), 1, 12);

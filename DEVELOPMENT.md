@@ -12,7 +12,7 @@ Open http://127.0.0.1:8000. Use HTTP rather than opening `index.html` through `f
 
 - `index.html`: header and Calendar/Venues views.
 - `assets/app.js`: rendering, navigation, search, shared conference cards, and interactions.
-- `assets/calendar.js`: shared deadline labels/emoji/visibility metadata, ISO date parsing, locale week starts, calendar range, event normalization, and card history/edition selection.
+- `assets/calendar.js`: shared deadline labels/emoji/visibility metadata, ISO date parsing, calendar range, event normalization, and card history/edition selection.
 - `assets/preferences.js`: preference parsing, serialization, and star/hide updates.
 - `assets/styles.css`: responsive layout and light/dark styling.
 
@@ -24,7 +24,7 @@ Keep the README limited to the general goal and conference JSON format. Put impl
 
 - The calendar spans the start of the same month last year through the same date next year. Clamp February 29 to February 28 when necessary. Start the view at the current month.
 - Date-only deadlines preserve their calendar date without inventing a time. Timed deadlines use the visitor's time zone. Unknown dates and times produce no placeholder messages.
-- Week rows follow the browser locale's Monday/Sunday convention. All seven columns fit the viewport. The month rail appears only at widths of at least 1200px.
+- Weeks start on Monday by default. The calendar footer allows switching the first day to Sunday. All seven columns fit the viewport. The month rail appears only at widths of at least 1200px.
 - The month picker follows the month occupying the largest visible date-cell area, excluding the sticky header and padding; ties favor the center month. Recalculate on scroll and resize.
 - When the compact layout hides the deadline type on a calendar card, hovering or focusing the card shows a tooltip with the venue name and deadline type. Clicking a card or compact tooltip opens the shared conference card with editions ordered by ascending submission deadline (actual or projected), unknown submission dates last. Hide an edition when all its known deadlines have passed, except that a calendar click must always include the selected edition and scroll its highlighted deadline into view (with the edition heading when they fit); retain editions with no known deadlines. Date-only deadlines pass only after their local calendar day ends. Keep venue controls above edition controls, and highlight the selected deadline.
 - Arrange venue cards in independent stacks without gaps caused by taller neighboring cards. Grid row spans are measured by `layoutVenueCards` and refreshed by a card ResizeObserver; preserve source/tab order and remeasure on view changes.
@@ -47,6 +47,7 @@ Store preferences in localStorage under `crypto-deadlines.preferences`:
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06T12:00:00.000Z",
+  "weekStartsOn": "monday",
   "venueStars": ["crypto"],
   "hiddenVenues": [],
   "editionStars": [{ "venueId": "ccs", "editionId": "2026-round-1" }]
@@ -54,6 +55,8 @@ Store preferences in localStorage under `crypto-deadlines.preferences`:
 ```
 
 Arrays are deduplicated and sorted. Missing `hiddenVenues` in older version 1 data means none are hidden; hidden status wins over a conflicting venue star. `updatedAt` is UTC or null for empty preferences. Keep the document JSON-serializable for possible future server storage, while retaining local operation. Synchronize changes across tabs and degrade to session memory with a notice if storage fails.
+
+`weekStartsOn` accepts `monday` or `sunday`. Missing or unrecognized values default to `monday`.
 
 ## Verification
 

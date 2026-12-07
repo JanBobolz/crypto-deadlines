@@ -2,7 +2,7 @@
 export const PREFERENCES_KEY = 'crypto-deadlines.preferences';
 
 export function emptyPreferences() {
-  return { schemaVersion: 1, updatedAt: null, venueStars: [], hiddenVenues: [], editionStars: [] };
+  return { schemaVersion: 1, updatedAt: null, venueStars: [], hiddenVenues: [], editionStars: [], weekStartsOn: 'monday' };
 }
 
 function uniqueStrings(values) {
@@ -23,6 +23,7 @@ function normalizePreferences(value) {
   return {
     schemaVersion: 1,
     updatedAt: typeof value.updatedAt === 'string' ? value.updatedAt : null,
+    weekStartsOn: value.weekStartsOn === 'sunday' ? 'sunday' : 'monday',
     venueStars: uniqueStrings(value.venueStars).filter(id => !hiddenVenues.includes(id)),
     hiddenVenues,
     editionStars: [...editionStars.values()].sort((a, b) =>

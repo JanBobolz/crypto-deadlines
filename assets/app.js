@@ -1,17 +1,15 @@
-import { DEADLINE_TYPES, dayKey, localDay, calendarRange, firstWeekday, flattenVenues, deadlinePassed, venueCardData } from './calendar.js';
+import { DEADLINE_TYPES, dayKey, localDay, calendarRange, flattenVenues, deadlinePassed, venueCardData } from './calendar.js';
 
 import { PREFERENCES_KEY, emptyPreferences, parsePreferences, toggleStar, toggleHiddenVenue } from './preferences.js';
 
 const $ = selector => document.querySelector(selector);
 const locale = navigator.language || 'en-GB';
 const today = localDay();
-const range = calendarRange(today, firstWeekday(locale));
-const rangeStart = dayKey(range.start);
-const rangeEnd = dayKey(range.end);
 const scroll = $('#calendar-scroll');
 const body = $('#calendar-body');
 const details = $('#event-details');
 const monthSelect = $('#month-jump');
+const weekStartSelect = $('#week-start');
 const monthFormat = new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' });
 const shortMonth = new Intl.DateTimeFormat(locale, { month: 'short' });
 const monthNameFormat = new Intl.DateTimeFormat(locale, { month: 'long' });
@@ -43,6 +41,9 @@ try {
 } catch {
   storageNotice('Preferences cannot be loaded from this browser. Changes will still work for this session.');
 }
+let range = calendarRange(today, weekStart());
+const rangeStart = dayKey(range.start);
+const rangeEnd = dayKey(range.end);
 
 function storageNotice(message) {
   $('#preference-status').textContent = message;
@@ -581,9 +582,32 @@ function calendarEventButton(event) {
   return button;
 }
 
+function weekStart() {
+  return preferences.weekStartsOn === 'sunday' ? 0 : 1;
+}
+
+function renderWeekdays() {
+  const headers = range.weeks[0].map(date => {
+    const className = `weekday${[0, 6].includes(date.getDay()) ? ' weekend' : ''}`;
+    return element('div', className, weekdayFormat.format(date).toLocaleUpperCase(locale));
+  });
+  $('#weekdays').replaceChildren(...headers);
+}
+
 function render() {
   closeDetails();
   const previousScroll = $('.calendar-shell').hidden ? savedCalendarScroll : scroll.scrollTop;
+  let visibleDate;
+  let rowOffset;
+  const firstDay = weekStart();
+  if (range.weeks[0][0].getDay() !== firstDay) {
+    const row = [...body.querySelectorAll('.calendar-week')].find(row => row.offsetTop + row.offsetHeight > previousScroll);
+    visibleDate = row?.querySelector('.day:not(.outside)')?.dataset.date;
+    rowOffset = previousScroll - (row?.offsetTop ?? previousScroll);
+    range = calendarRange(today, firstDay);
+    renderWeekdays();
+    lastSearchResultId = null;
+  }
   const visibleEvents = events.filter(event => inCalendarRange(event.day) && !venueHidden(event.venue.id) &&
     (!secondaryEvent(event) || editionStarred(event.venue.id, event.edition.id) || revealedEvents.has(event.id))
   );
@@ -624,7 +648,8 @@ function render() {
   }
   body.replaceChildren(fragment);
   updateSearchStatus();
-  scroll.scrollTop = previousScroll;
+  const anchor = visibleDate && body.querySelector(`[data-date="${visibleDate}"]`);
+  scroll.scrollTop = anchor ? anchor.parentElement.offsetTop + rowOffset : previousScroll;
   placeMonthLabels();
   updateVisibleMonth();
   if (initialView) {
@@ -673,9 +698,11 @@ months.forEach((month, index) => {
   monthSelect.append(option);
 });
 $('#timezone-label').textContent = `Times in ${Intl.DateTimeFormat().resolvedOptions().timeZone || 'your local timezone'}`;
-range.weeks[0].forEach(date => {
-  const className = `weekday${[0, 6].includes(date.getDay()) ? ' weekend' : ''}`;
-  $('#weekdays').append(element('div', className, weekdayFormat.format(date).toLocaleUpperCase(locale)));
+renderWeekdays();
+weekStartSelect.value = preferences.weekStartsOn;
+weekStartSelect.addEventListener('change', () => {
+  savePreferences({ ...preferences, weekStartsOn: weekStartSelect.value, updatedAt: new Date().toISOString() });
+  if (ready) render();
 });
 $('#search').addEventListener('input', () => {
   lastSearchResultId = null;
@@ -779,6 +806,7 @@ window.addEventListener('hashchange', setView);
 window.addEventListener('storage', event => {
   if (event.key !== PREFERENCES_KEY && event.key !== null) return;
   try { preferences = event.newValue ? parsePreferences(event.newValue) : emptyPreferences(); } catch { return; }
+  weekStartSelect.value = preferences.weekStartsOn;
   if (ready) { render(); renderVenues(); }
 });
 load();
