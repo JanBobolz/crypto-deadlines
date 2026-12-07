@@ -541,7 +541,8 @@ function goToMonth(index) {
 }
 
 function calendarEventButton(event) {
-  const button = element('button', `event ${event.type}${venueStarred(event.venue.id) ? ' starred' : ''}`);
+  const starred = venueStarred(event.venue.id);
+  const button = element('button', `event ${event.type}${starred ? ' starred' : ''}`);
   button.type = 'button';
   button.dataset.event = event.id;
   button.setAttribute('aria-haspopup', 'dialog');
@@ -550,6 +551,12 @@ function calendarEventButton(event) {
   button.setAttribute('aria-label',
     `${event.venue.name} ${typeLabel(event.type)}, ${event.edition.label}, ${dateFormat.format(event.date)}${time}`
   );
+  if (starred) {
+    const stars = element('span', 'event-stars');
+    stars.setAttribute('aria-hidden', 'true');
+    for (let index = 0; index < 3; index++) stars.append(element('span', '', '★'));
+    button.append(stars);
+  }
   const summary = element('span', 'event-summary');
   if (event.type !== 'submission') {
     const icon = element('span', 'event-icon', DEADLINE_TYPES[event.type].emoji);
