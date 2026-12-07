@@ -1432,7 +1432,7 @@ main {
   }
 }
 
-/* Non-submission symbols remain visible when labels collapse on small screens. */
+/* Deadline symbols remain visible when labels collapse on small screens. */
 
 .event-icon {
   display: inline-block;
@@ -1440,6 +1440,10 @@ main {
   font-size: 1em;
   line-height: 1.45;
   flex-shrink: 0;
+}
+
+.event.submission .event-icon {
+  display: none;
 }
 
 @container(max-width:1050px) {
@@ -1785,6 +1789,27 @@ main {
 }
 
 @media(max-width:480px) {
+  .event-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    text-align: center;
+  }
+
+  .event-icon {
+    margin-right: 0;
+  }
+
+  .event-summary strong {
+    flex: none;
+    max-width: 100%;
+  }
+
+  .event.submission .event-icon {
+    display: inline-block;
+  }
+
   .calendar-venue-name {
     display: none;
   }

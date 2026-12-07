@@ -568,11 +568,9 @@ function calendarEventButton(event) {
     button.append(stars);
   }
   const summary = element('span', 'event-summary');
-  if (event.type !== 'submission') {
-    const icon = element('span', 'event-icon', DEADLINE_TYPES[event.type].emoji);
-    icon.setAttribute('aria-hidden', 'true');
-    summary.append(icon);
-  }
+  const icon = element('span', 'event-icon', DEADLINE_TYPES[event.type].emoji);
+  icon.setAttribute('aria-hidden', 'true');
+  summary.append(icon);
   const venueLabel = element('strong');
   venueLabel.append(element('span', 'calendar-venue-name', event.venue.name), element('span', 'calendar-venue-short', event.venue.shortName));
   summary.append(venueLabel);
