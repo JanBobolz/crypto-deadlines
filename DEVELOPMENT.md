@@ -25,6 +25,7 @@ library and stops if the pull or data validation fails. It works from any direct
 The generated calendar is ignored by Git. Date-only deadlines become all-day events;
 timed deadlines are converted to UTC. Descriptions link to the edition website when
 available and list the edition's other deadlines with their original dates and offsets.
+Estimated submission event names end with ` (est.)`.
 The calendar footer's Subscribe as iCal button opens a modal with the absolute URL
 to this file and a copy button. Generate and serve `conferences.ical` alongside
 `index.html` on the deployed site so this subscription URL is available.

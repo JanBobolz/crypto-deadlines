@@ -41,7 +41,7 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(calendar.count('BEGIN:VEVENT'), 3)
         self.assertIn('SUMMARY:🙋 Example registration\r\n', calendar)
         self.assertIn('SUMMARY:📤 Example submission\r\n', calendar)
-        self.assertIn('SUMMARY:❓ Example submission\r\n', calendar)
+        self.assertIn('SUMMARY:❓ Example submission (est.)\r\n', calendar)
         self.assertIn('DTSTART:20270104T115900Z\r\n', calendar)
         self.assertIn('DTSTART;VALUE=DATE:20261231\r\nDTEND;VALUE=DATE:20270101', calendar)
         self.assertIn('DTSTART;VALUE=DATE:20280229\r\nDTEND;VALUE=DATE:20280301', calendar)

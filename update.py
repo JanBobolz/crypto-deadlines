@@ -80,6 +80,8 @@ def build_calendar(data):
                 identity = repr((venue['id'], edition['id'], suffix))
                 uid = uuid5(NAMESPACE_URL, identity)
                 summary = f'{emoji} {venue["name"]} {suffix}'
+                if kind == 'submission-projected':
+                    summary += ' (est.)'
                 lines.extend([
                     'BEGIN:VEVENT',
                     f'UID:{uid}@crypto-deadlines',
