@@ -18,7 +18,7 @@ Open http://127.0.0.1:8000. Use HTTP rather than opening `index.html` through `f
 - `assets/preferences.js`: preference parsing, serialization, and star/hide updates.
 - `assets/styles.css`: responsive layout and light/dark styling.
 
-Static resources live under `assets/` and `data/`; keep URLs relative so deployment under `/crypto-deadlines/` works. JavaScript imports are relative to the importing module, and the JSON fetch resolves from `import.meta.url`. Manifest icon URLs are relative to the manifest in `assets/`.
+Static resources live under `assets/` and `data/`; keep URLs relative so deployment at a subdomain root or under `/crypto-deadlines/` works. JavaScript imports are relative to the importing module, and the JSON fetch resolves from `import.meta.url`. Manifest icon URLs are relative to the manifest in `assets/`; keep its `start_url` and `scope` set to `../` so they resolve to the site root rather than the assets directory in either deployment.
 
 Keep the README limited to the general goal and conference JSON format. Put implementation and maintenance notes here.
 
