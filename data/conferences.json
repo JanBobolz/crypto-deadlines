@@ -1161,6 +1161,1139 @@
           "notes": "Estimate: last Monday of October, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         }
       ]
+    },
+    {
+      "id": "esorics",
+      "shortName": "ESORICS",
+      "name": "ESORICS",
+      "url": "https://conf.laas.fr/esorics/",
+      "editions": [
+        {
+          "id": "2025-winter-cycle",
+          "label": "2025 · Winter cycle",
+          "url": "https://esorics2025.sciencesconf.org/",
+          "location": "Toulouse, France",
+          "deadlines": {
+            "registration": "2025-01-10T23:59:00-12:00",
+            "submission": "2025-01-10T23:59:00-12:00",
+            "notification": "2025-03-24",
+            "camera-ready": "2025-04-14"
+          },
+          "sources": [
+            "https://esorics2025.sciencesconf.org/resource/page/id/1",
+            "https://listes.lip6.fr/sympa/arc/petri-net-world/2024-12/msg00009.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-spring-cycle",
+          "label": "2025 · Spring cycle",
+          "url": "https://esorics2025.sciencesconf.org/",
+          "location": "Toulouse, France",
+          "deadlines": {
+            "submission": "2025-04-29",
+            "notification": "2025-06-20",
+            "camera-ready": "2025-07-03"
+          },
+          "sources": [
+            "https://esorics2025.sciencesconf.org/resource/page/id/1"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The updated call extended paper submission from April 22 to April 29 AoE, with no clock time or separate updated abstract cutoff in that announcement."
+        },
+        {
+          "id": "2026-winter-cycle",
+          "label": "2026 · Winter cycle",
+          "url": "https://sites.google.com/di.uniroma1.it/esorics2026/home",
+          "location": "Rome, Italy",
+          "deadlines": {
+            "submission": "2026-01-09T23:59:00-12:00",
+            "notification": "2026-03-10",
+            "camera-ready": "2026-03-24"
+          },
+          "sources": [
+            "https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-spring-cycle",
+          "label": "2026 · Spring cycle",
+          "url": "https://sites.google.com/di.uniroma1.it/esorics2026/home",
+          "location": "Rome, Italy",
+          "deadlines": {
+            "submission": "2026-04-21T23:59:00-12:00",
+            "notification": "2026-06-12",
+            "camera-ready": "2026-06-26"
+          },
+          "sources": [
+            "https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-winter-cycle",
+          "label": "2027 · Winter cycle",
+          "url": "https://www.esorics2027.org/",
+          "location": "Vienna, Austria",
+          "deadlines": {
+            "submission": "2027-01-08T23:59:00-12:00",
+            "notification": "2027-03-10",
+            "camera-ready": "2027-03-24"
+          },
+          "sources": [
+            "https://www.esorics2027.org/call-for/papers"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-spring-cycle",
+          "label": "2027 · Spring cycle",
+          "url": "https://www.esorics2027.org/",
+          "location": "Vienna, Austria",
+          "deadlines": {
+            "submission": "2027-04-20T23:59:00-12:00",
+            "notification": "2027-06-12",
+            "camera-ready": "2027-06-26"
+          },
+          "sources": [
+            "https://www.esorics2027.org/call-for/papers"
+          ],
+          "verifiedOn": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "usenix-security",
+      "shortName": "USENIX",
+      "name": "USENIX Security",
+      "url": "https://www.usenix.org/conferences/security",
+      "editions": [
+        {
+          "id": "2025-cycle-1",
+          "label": "2025 · Cycle 1",
+          "url": "https://www.usenix.org/conference/usenixsecurity25",
+          "location": "Seattle, WA, USA",
+          "deadlines": {
+            "submission": "2024-09-04",
+            "early-reject": "2024-10-15",
+            "rebuttal": "2024-11-25",
+            "notification": "2024-12-11",
+            "camera-ready": "2025-01-30"
+          },
+          "sources": [
+            "https://www.usenix.org/conference/usenixsecurity25/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-cycle-2",
+          "label": "2025 · Cycle 2",
+          "url": "https://www.usenix.org/conference/usenixsecurity25",
+          "location": "Seattle, WA, USA",
+          "deadlines": {
+            "submission": "2025-01-22",
+            "early-reject": "2025-03-04",
+            "rebuttal": "2025-04-14",
+            "notification": "2025-04-30",
+            "camera-ready": "2025-06-12"
+          },
+          "sources": [
+            "https://www.usenix.org/conference/usenixsecurity25/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-cycle-1",
+          "label": "2026 · Cycle 1",
+          "url": "https://www.usenix.org/conference/usenixsecurity26",
+          "location": "Baltimore, MD, USA",
+          "deadlines": {
+            "registration": "2025-08-19T23:59:00-12:00",
+            "submission": "2025-08-26T23:59:00-12:00",
+            "early-reject": "2025-10-07",
+            "rebuttal": "2025-11-13",
+            "notification": "2025-12-04",
+            "camera-ready": "2026-01-15"
+          },
+          "sources": [
+            "https://www.usenix.org/conference/usenixsecurity26/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-cycle-2",
+          "label": "2026 · Cycle 2",
+          "url": "https://www.usenix.org/conference/usenixsecurity26",
+          "location": "Baltimore, MD, USA",
+          "deadlines": {
+            "registration": "2026-01-29T23:59:00-12:00",
+            "submission": "2026-02-05T23:59:00-12:00",
+            "early-reject": "2026-03-17",
+            "rebuttal": "2026-04-23",
+            "notification": "2026-05-14",
+            "camera-ready": "2026-06-11"
+          },
+          "sources": [
+            "https://www.usenix.org/conference/usenixsecurity26/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-cycle-1",
+          "label": "2027 · Cycle 1",
+          "url": "https://www.usenix.org/conference/usenixsecurity27",
+          "location": "Denver, CO, USA",
+          "deadlines": {
+            "registration": "2026-08-18",
+            "submission": "2026-08-25",
+            "early-reject": "2026-10-06",
+            "rebuttal": "2026-11-12",
+            "notification": "2026-12-03",
+            "camera-ready": "2027-01-14"
+          },
+          "sources": [
+            "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The call lists AoE dates. Submission artifacts are due August 28."
+        },
+        {
+          "id": "2027-cycle-2",
+          "label": "2027 · Cycle 2",
+          "url": "https://www.usenix.org/conference/usenixsecurity27",
+          "location": "Denver, CO, USA",
+          "deadlines": {
+            "registration": "2027-01-19",
+            "submission": "2027-01-26",
+            "early-reject": "2027-03-09",
+            "rebuttal": "2027-04-15",
+            "notification": "2027-05-06",
+            "camera-ready": "2027-06-03"
+          },
+          "sources": [
+            "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The call lists AoE dates. Submission artifacts are due January 29."
+        },
+        {
+          "id": "2028-cycle-1",
+          "label": "2028 · Cycle 1",
+          "url": "https://www.usenix.org/conferences/security",
+          "deadlines": {
+            "submission-projected": "2027-08-24"
+          },
+          "sources": [
+            "https://www.usenix.org/conference/usenixsecurity25/call-for-papers",
+            "https://www.usenix.org/conference/usenixsecurity26/call-for-papers",
+            "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: Tuesday nearest the Cycle 1 median of August 26. The two latest Cycle 1 deadlines both fell on Tuesday in late August."
+        }
+      ]
+    },
+    {
+      "id": "csf",
+      "shortName": "CSF",
+      "name": "CSF",
+      "url": "https://www.ieee-security.org/TC/CSF2027/",
+      "editions": [
+        {
+          "id": "2025-spring-cycle",
+          "label": "2025 · Spring cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2025/",
+          "deadlines": {
+            "submission": "2024-05-28",
+            "notification": "2024-07-30"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2025/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-fall-cycle",
+          "label": "2025 · Fall cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2025/",
+          "deadlines": {
+            "submission": "2024-10-01",
+            "notification": "2024-12-03"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2025/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-winter-cycle",
+          "label": "2025 · Winter cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2025/",
+          "deadlines": {
+            "submission": "2025-02-04",
+            "notification": "2025-04-08"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2025/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-summer-cycle",
+          "label": "2026 · Summer cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2026/",
+          "deadlines": {
+            "submission": "2025-07-24",
+            "notification": "2025-09-25"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2026/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-fall-cycle",
+          "label": "2026 · Fall cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2026/",
+          "deadlines": {
+            "submission": "2025-10-09",
+            "notification": "2025-12-11"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2026/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-winter-cycle",
+          "label": "2026 · Winter cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2026/",
+          "deadlines": {
+            "submission": "2026-01-29",
+            "notification": "2026-04-01"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2026/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-summer-cycle",
+          "label": "2027 · Summer cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2027/",
+          "deadlines": {
+            "submission": "2026-08-03",
+            "notification": "2026-10-07"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2027/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-fall-cycle",
+          "label": "2027 · Fall cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2027/",
+          "deadlines": {
+            "submission": "2026-10-15",
+            "notification": "2026-12-14"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2027/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-winter-cycle",
+          "label": "2027 · Winter cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2027/",
+          "deadlines": {
+            "submission": "2027-01-28",
+            "notification": "2027-04-05"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2027/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2028-summer-cycle",
+          "label": "2028 · Summer cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2027/",
+          "deadlines": {
+            "submission-projected": "2027-07-29"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2026/cfp.html",
+            "https://www.ieee-security.org/TC/CSF2027/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: midpoint of the July 24 and August 3 Summer cycle submissions. The 2025 edition used an earlier Spring cycle."
+        },
+        {
+          "id": "2028-fall-cycle",
+          "label": "2028 · Fall cycle",
+          "url": "https://www.ieee-security.org/TC/CSF2027/",
+          "deadlines": {
+            "submission-projected": "2027-10-07"
+          },
+          "sources": [
+            "https://www.ieee-security.org/TC/CSF2025/cfp.html",
+            "https://www.ieee-security.org/TC/CSF2026/cfp.html",
+            "https://www.ieee-security.org/TC/CSF2027/cfp.html"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: Thursday nearest the October 9 median of the three most recent Fall cycle submissions."
+        }
+      ]
+    },
+    {
+      "id": "secrypt",
+      "shortName": "SECRYPT",
+      "name": "SECRYPT",
+      "url": "https://secrypt.scitevents.org/",
+      "editions": [
+        {
+          "id": "2025-stage-1",
+          "label": "2025 · Stage 1",
+          "url": "https://secrypt.scitevents.org/Home.aspx?y=2025",
+          "location": "Bilbao, Spain",
+          "deadlines": {
+            "submission": "2025-02-06",
+            "notification": "2025-03-17",
+            "camera-ready": "2025-03-31"
+          },
+          "sources": [
+            "https://secrypt.scitevents.org/ImportantDates.aspx?y=2025"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-stage-2",
+          "label": "2025 · Stage 2",
+          "url": "https://secrypt.scitevents.org/Home.aspx?y=2025",
+          "location": "Bilbao, Spain",
+          "deadlines": {
+            "submission": "2025-03-26",
+            "notification": "2025-04-23",
+            "camera-ready": "2025-04-29"
+          },
+          "sources": [
+            "https://secrypt.scitevents.org/ImportantDates.aspx?y=2025"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-stage-1",
+          "label": "2026 · Stage 1",
+          "url": "https://secrypt.scitevents.org/Home.aspx?y=2026",
+          "location": "Porto, Portugal",
+          "deadlines": {
+            "submission": "2026-03-23",
+            "notification": "2026-04-30",
+            "camera-ready": "2026-05-15"
+          },
+          "sources": [
+            "https://secrypt.scitevents.org/ImportantDates.aspx?y=2026"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-stage-2",
+          "label": "2026 · Stage 2",
+          "url": "https://secrypt.scitevents.org/Home.aspx?y=2026",
+          "location": "Porto, Portugal",
+          "deadlines": {
+            "submission": "2026-04-23",
+            "notification": "2026-05-22",
+            "camera-ready": "2026-06-05"
+          },
+          "sources": [
+            "https://secrypt.scitevents.org/ImportantDates.aspx?y=2026"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-stage-1",
+          "label": "2027 · Stage 1",
+          "url": "https://secrypt.scitevents.org/Home.aspx?y=2027",
+          "location": "Rome, Italy",
+          "deadlines": {
+            "submission": "2027-02-16",
+            "notification": "2027-04-09",
+            "camera-ready": "2027-04-21"
+          },
+          "sources": [
+            "https://secrypt.scitevents.org/ImportantDates.aspx?y=2027"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-stage-2",
+          "label": "2027 · Stage 2",
+          "url": "https://secrypt.scitevents.org/Home.aspx?y=2027",
+          "location": "Rome, Italy",
+          "deadlines": {
+            "submission": "2027-03-25",
+            "notification": "2027-05-19",
+            "camera-ready": "2027-06-02"
+          },
+          "sources": [
+            "https://secrypt.scitevents.org/ImportantDates.aspx?y=2027"
+          ],
+          "verifiedOn": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "latincrypt",
+      "shortName": "Latincrypt",
+      "name": "Latincrypt",
+      "url": "https://latincrypt.net/editions",
+      "editions": [
+        {
+          "id": "2023",
+          "label": "2023",
+          "url": "https://www.espe.edu.ec/latincrypt/",
+          "location": "Sangolquí, Ecuador",
+          "deadlines": {
+            "registration": "2023-06-02T23:59:00-12:00",
+            "submission": "2023-06-09T23:59:00-12:00",
+            "notification": "2023-07-15",
+            "camera-ready": "2023-08-17"
+          },
+          "sources": [
+            "https://easychair.org/cfp/latincrypt2023"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The organizers extended both abstract and paper submissions."
+        },
+        {
+          "id": "2025",
+          "label": "2025",
+          "url": "https://ciencias.medellin.unal.edu.co/eventos/latincrypt/",
+          "location": "Medellín, Colombia",
+          "deadlines": {
+            "registration": "2025-05-16T23:59:00-12:00",
+            "submission": "2025-05-16T23:59:00-12:00",
+            "notification": "2025-07-18",
+            "camera-ready": "2025-08-01"
+          },
+          "sources": [
+            "https://ciencias.medellin.unal.edu.co/eventos/latincrypt/images/CFP_2025_may_10th.pdf"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The extension explicitly allowed both new submissions and updates through May 16 AoE."
+        },
+        {
+          "id": "2027",
+          "label": "2027",
+          "url": "https://latincrypt.net/editions",
+          "deadlines": {
+            "submission-projected": "2027-05-21"
+          },
+          "sources": [
+            "https://easychair.org/cfp/latincrypt2023",
+            "https://ciencias.medellin.unal.edu.co/eventos/latincrypt/images/CFP_2025_may_10th.pdf"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: the original May and June deadlines of the two prior biennial editions point to late May. The 2023 and 2025 extensions are excluded. The series archive was unavailable at verification."
+        }
+      ]
+    },
+    {
+      "id": "ares",
+      "shortName": "ARES",
+      "name": "ARES",
+      "url": "https://www.ares-conference.eu/",
+      "editions": [
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://2024.ares-conference.eu/",
+          "location": "Vienna, Austria",
+          "deadlines": {
+            "submission": "2024-03-13",
+            "notification": "2024-05-03",
+            "camera-ready": "2024-06-18"
+          },
+          "sources": [
+            "https://2024.ares-conference.eu/open-calls/",
+            "https://www.ieee-security.org/Calendar/cfps/cfp-ARES2024.html"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The February 28 submission deadline was extended to March 13. Camera-ready files were due in TAPS on June 11, with final TAPS completion due June 18."
+        },
+        {
+          "id": "2025",
+          "label": "2025",
+          "url": "https://www.2025.ares-conference.eu/",
+          "location": "Ghent, Belgium",
+          "deadlines": {
+            "submission": "2025-03-11",
+            "notification": "2025-05-02",
+            "camera-ready": "2025-06-13"
+          },
+          "sources": [
+            "https://www.2025.ares-conference.eu/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Extended main conference paper deadline."
+        },
+        {
+          "id": "2026",
+          "label": "2026",
+          "url": "https://www.ares-conference.eu/archive",
+          "location": "Linköping, Sweden",
+          "deadlines": {
+            "registration": "2026-03-02",
+            "submission": "2026-03-09",
+            "notification": "2026-05-13",
+            "camera-ready": "2026-06-13"
+          },
+          "sources": [
+            "https://www.ares-conference.eu/open-calls/",
+            "https://www.ares-conference.eu/submission-guidelines"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The main call retains the 2026 deadlines beneath its updated 2027 heading."
+        },
+        {
+          "id": "2027",
+          "label": "2027",
+          "url": "https://www.ares-conference.eu/open-calls/",
+          "location": "Venice, Italy",
+          "deadlines": {
+            "submission-projected": "2027-03-04"
+          },
+          "sources": [
+            "https://www.ieee-security.org/Calendar/cfps/cfp-ARES2024.html",
+            "https://www.2025.ares-conference.eu/",
+            "https://www.ares-conference.eu/open-calls/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: midpoint of the original February 28 (2024) and March 9 (2026) deadlines. The 2025 site gives the extended date only. The 2027 call still displays the 2026 deadline table."
+        }
+      ]
+    },
+    {
+      "id": "ndss",
+      "shortName": "NDSS",
+      "name": "NDSS",
+      "url": "https://www.ndss-symposium.org/",
+      "editions": [
+        {
+          "id": "2025-summer-cycle",
+          "label": "2025 · Summer cycle",
+          "url": "https://www.ndss-symposium.org/ndss2025/",
+          "location": "San Diego, CA, USA",
+          "deadlines": {
+            "submission": "2024-04-17T23:59:00-12:00",
+            "early-reject": "2024-05-21",
+            "rebuttal": "2024-06-13",
+            "notification": "2024-06-20",
+            "camera-ready": "2024-09-12"
+          },
+          "sources": [
+            "https://www.ndss-symposium.org/ndss2025/submissions/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-fall-cycle",
+          "label": "2025 · Fall cycle",
+          "url": "https://www.ndss-symposium.org/ndss2025/",
+          "location": "San Diego, CA, USA",
+          "deadlines": {
+            "submission": "2024-07-10T23:59:00-12:00",
+            "early-reject": "2024-08-20",
+            "rebuttal": "2024-09-13",
+            "notification": "2024-09-19",
+            "camera-ready": "2024-12-05"
+          },
+          "sources": [
+            "https://www.ndss-symposium.org/ndss2025/submissions/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-summer-cycle",
+          "label": "2026 · Summer cycle",
+          "url": "https://www.ndss-symposium.org/ndss2026/",
+          "location": "San Diego, CA, USA",
+          "deadlines": {
+            "submission": "2025-04-23T23:59:00-12:00",
+            "early-reject": "2025-05-28",
+            "rebuttal": "2025-06-20T23:59:00-12:00",
+            "notification": "2025-07-02",
+            "camera-ready": "2025-09-10T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.ndss-symposium.org/ndss2026/submissions/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-fall-cycle",
+          "label": "2026 · Fall cycle",
+          "url": "https://www.ndss-symposium.org/ndss2026/",
+          "location": "San Diego, CA, USA",
+          "deadlines": {
+            "submission": "2025-08-06T23:59:00-12:00",
+            "early-reject": "2025-09-17",
+            "rebuttal": "2025-10-10T23:59:00-12:00",
+            "notification": "2025-10-22",
+            "camera-ready": "2025-12-17T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.ndss-symposium.org/ndss2026/submissions/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-summer-cycle",
+          "label": "2027 · Summer cycle",
+          "url": "https://www.ndss-symposium.org/ndss2027/",
+          "location": "Seoul, South Korea",
+          "deadlines": {
+            "submission": "2026-05-06T23:59:00-12:00",
+            "early-reject": "2026-06-18",
+            "rebuttal": "2026-07-17T23:59:00-12:00",
+            "notification": "2026-07-29",
+            "camera-ready": "2026-09-30T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The call marks the July rebuttal and author notification dates as tentative. Interactive discussion ends July 22."
+        },
+        {
+          "id": "2027-fall-cycle",
+          "label": "2027 · Fall cycle",
+          "url": "https://www.ndss-symposium.org/ndss2027/",
+          "location": "Seoul, South Korea",
+          "deadlines": {
+            "submission": "2026-08-19T23:59:00-12:00",
+            "rebuttal": "2026-11-21T23:59:00-12:00",
+            "notification": "2026-12-02",
+            "camera-ready": "2027-02-07T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Interactive discussion ends November 26. Major revision decisions are scheduled for January 25."
+        },
+        {
+          "id": "2028-summer-cycle",
+          "label": "2028 · Summer cycle",
+          "url": "https://www.ndss-symposium.org/",
+          "deadlines": {
+            "submission-projected": "2027-04-21"
+          },
+          "sources": [
+            "https://www.ndss-symposium.org/ndss2025/submissions/call-for-papers/",
+            "https://www.ndss-symposium.org/ndss2026/submissions/call-for-papers/",
+            "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: Wednesday nearest April 23, the median of the three latest Summer cycle submissions."
+        },
+        {
+          "id": "2028-fall-cycle",
+          "label": "2028 · Fall cycle",
+          "url": "https://www.ndss-symposium.org/",
+          "deadlines": {
+            "submission-projected": "2027-08-04"
+          },
+          "sources": [
+            "https://www.ndss-symposium.org/ndss2025/submissions/call-for-papers/",
+            "https://www.ndss-symposium.org/ndss2026/submissions/call-for-papers/",
+            "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: Wednesday nearest August 6, the median of the three latest Fall cycle submissions."
+        }
+      ]
+    },
+    {
+      "id": "ct-rsa",
+      "shortName": "CT-RSA",
+      "name": "CT-RSA",
+      "url": "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/",
+      "alternativeName": "CT-RSAC",
+      "editions": [
+        {
+          "id": "2025",
+          "label": "2025",
+          "url": "https://ct-rsa-2025.csa.iisc.ac.in/",
+          "location": "San Francisco, CA, USA",
+          "deadlines": {
+            "submission": "2024-10-30",
+            "notification": "2025-01-10",
+            "camera-ready": "2025-01-20"
+          },
+          "sources": [
+            "https://ct-rsa-2025.csa.iisc.ac.in/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The paper deadline was extended from October 15 to October 30."
+        },
+        {
+          "id": "2026",
+          "label": "2026",
+          "url": "https://conference.wsu.edu/ct-rsa-2026/",
+          "location": "San Francisco, CA, USA",
+          "deadlines": {
+            "submission": "2025-10-24",
+            "notification": "2025-12-07"
+          },
+          "sources": [
+            "https://conference.wsu.edu/ct-rsa-2026/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The decision date was tentative. The camera-ready date is omitted because the official call gives January 10, 2025, before submission."
+        },
+        {
+          "id": "2027",
+          "label": "2027",
+          "url": "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/",
+          "location": "San Francisco, CA, USA",
+          "deadlines": {
+            "submission": "2026-10-22",
+            "notification": "2026-12-03",
+            "camera-ready": "2027-01-12"
+          },
+          "sources": [
+            "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The call labels the schedule tentative and gives the submission date in AoE without a clock time."
+        },
+        {
+          "id": "2028",
+          "label": "2028",
+          "url": "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/",
+          "deadlines": {
+            "submission-projected": "2027-10-22"
+          },
+          "sources": [
+            "https://ct-rsa-2025.csa.iisc.ac.in/",
+            "https://conference.wsu.edu/ct-rsa-2026/",
+            "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: median of the original October 15, October 24 and October 22 submission dates. The 2025 extension is excluded."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "shortName": "PETS",
+      "name": "PETS",
+      "url": "https://petsymposium.org/",
+      "alternativeName": "PoPETs",
+      "editions": [
+        {
+          "id": "2025-issue-1",
+          "label": "2025 · Issue 1",
+          "url": "https://petsymposium.org/2025/",
+          "deadlines": {
+            "submission": "2024-05-31T23:59:59-12:00",
+            "rebuttal": "2024-07-19T23:59:59-12:00",
+            "notification": "2024-08-01T23:59:59-12:00",
+            "camera-ready": "2024-09-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp25.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-issue-2",
+          "label": "2025 · Issue 2",
+          "url": "https://petsymposium.org/2025/",
+          "deadlines": {
+            "submission": "2024-08-31T23:59:59-12:00",
+            "rebuttal": "2024-10-18T23:59:59-12:00",
+            "notification": "2024-11-01T23:59:59-12:00",
+            "camera-ready": "2024-12-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp25.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-issue-3",
+          "label": "2025 · Issue 3",
+          "url": "https://petsymposium.org/2025/",
+          "deadlines": {
+            "submission": "2024-11-30T23:59:59-12:00",
+            "rebuttal": "2025-01-17T23:59:59-12:00",
+            "notification": "2025-02-01T23:59:59-12:00",
+            "camera-ready": "2025-03-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp25.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2025-issue-4",
+          "label": "2025 · Issue 4",
+          "url": "https://petsymposium.org/2025/",
+          "deadlines": {
+            "submission": "2025-02-28T23:59:59-12:00",
+            "rebuttal": "2025-04-18T23:59:59-12:00",
+            "notification": "2025-05-01T23:59:59-12:00",
+            "camera-ready": "2025-06-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp25.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-issue-1",
+          "label": "2026 · Issue 1",
+          "url": "https://petsymposium.org/2026/",
+          "deadlines": {
+            "submission": "2025-05-31T23:59:59-12:00",
+            "rebuttal": "2025-07-17T23:59:59-12:00",
+            "notification": "2025-08-01T23:59:59-12:00",
+            "camera-ready": "2025-09-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp26.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-issue-2",
+          "label": "2026 · Issue 2",
+          "url": "https://petsymposium.org/2026/",
+          "deadlines": {
+            "submission": "2025-08-31T23:59:59-12:00",
+            "rebuttal": "2025-10-16T23:59:59-12:00",
+            "notification": "2025-11-01T23:59:59-12:00",
+            "camera-ready": "2025-12-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp26.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-issue-3",
+          "label": "2026 · Issue 3",
+          "url": "https://petsymposium.org/2026/",
+          "deadlines": {
+            "submission": "2025-11-30T23:59:59-12:00",
+            "rebuttal": "2026-01-19T23:59:59-12:00",
+            "notification": "2026-02-01T23:59:59-12:00",
+            "camera-ready": "2026-03-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp26.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2026-issue-4",
+          "label": "2026 · Issue 4",
+          "url": "https://petsymposium.org/2026/",
+          "deadlines": {
+            "submission": "2026-02-28T23:59:59-12:00",
+            "rebuttal": "2026-04-16T23:59:59-12:00",
+            "notification": "2026-05-01T23:59:59-12:00",
+            "camera-ready": "2026-06-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp26.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-issue-1",
+          "label": "2027 · Issue 1",
+          "url": "https://petsymposium.org/2027/",
+          "deadlines": {
+            "submission": "2026-05-31T23:59:59-12:00",
+            "rebuttal": "2026-07-17T23:59:59-12:00",
+            "notification": "2026-08-01T23:59:59-12:00",
+            "camera-ready": "2026-09-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp27.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-issue-2",
+          "label": "2027 · Issue 2",
+          "url": "https://petsymposium.org/2027/",
+          "deadlines": {
+            "submission": "2026-08-31T23:59:59-12:00",
+            "rebuttal": "2026-10-18T23:59:59-12:00",
+            "notification": "2026-11-01T23:59:59-12:00",
+            "camera-ready": "2026-12-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp27.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-issue-3",
+          "label": "2027 · Issue 3",
+          "url": "https://petsymposium.org/2027/",
+          "deadlines": {
+            "submission": "2026-11-30T23:59:59-12:00",
+            "rebuttal": "2027-01-18T23:59:59-12:00",
+            "notification": "2027-02-01T23:59:59-12:00",
+            "camera-ready": "2027-03-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp27.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2027-issue-4",
+          "label": "2027 · Issue 4",
+          "url": "https://petsymposium.org/2027/",
+          "deadlines": {
+            "submission": "2027-02-28T23:59:59-12:00",
+            "rebuttal": "2027-04-16T23:59:59-12:00",
+            "notification": "2027-05-01T23:59:59-12:00",
+            "camera-ready": "2027-06-15T23:59:59-12:00"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp27.php"
+          ],
+          "verifiedOn": "2026-12-07"
+        },
+        {
+          "id": "2028-issue-1",
+          "label": "2028 · Issue 1",
+          "url": "https://petsymposium.org/",
+          "deadlines": {
+            "submission-projected": "2027-05-31"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp25.php",
+            "https://petsymposium.org/cfp26.php",
+            "https://petsymposium.org/cfp27.php"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: the three latest PoPETs volumes all used May 31 for Issue 1."
+        },
+        {
+          "id": "2028-issue-2",
+          "label": "2028 · Issue 2",
+          "url": "https://petsymposium.org/",
+          "deadlines": {
+            "submission-projected": "2027-08-31"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp25.php",
+            "https://petsymposium.org/cfp26.php",
+            "https://petsymposium.org/cfp27.php"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: the three latest PoPETs volumes all used August 31 for Issue 2."
+        },
+        {
+          "id": "2028-issue-3",
+          "label": "2028 · Issue 3",
+          "url": "https://petsymposium.org/",
+          "deadlines": {
+            "submission-projected": "2027-11-30"
+          },
+          "sources": [
+            "https://petsymposium.org/cfp25.php",
+            "https://petsymposium.org/cfp26.php",
+            "https://petsymposium.org/cfp27.php"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: the three latest PoPETs volumes all used November 30 for Issue 3."
+        }
+      ]
+    },
+    {
+      "id": "cans",
+      "shortName": "CANS",
+      "name": "CANS",
+      "url": "https://uow-ic2.github.io/cans2026/",
+      "editions": [
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://2024.cansconference.org/home",
+          "location": "Cambridge, UK",
+          "deadlines": {
+            "submission": "2024-04-24",
+            "notification": "2024-06-17",
+            "camera-ready": "2024-07-01"
+          },
+          "sources": [
+            "https://2024.cansconference.org/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "The call extended the paper submission deadline from April 14 to April 24 AoE."
+        },
+        {
+          "id": "2025",
+          "label": "2025",
+          "url": "https://cy2sec.comm.eng.osaka-u.ac.jp/miyaji-lab/event/cans2025/index.html",
+          "location": "Osaka, Japan",
+          "deadlines": {
+            "registration": "2025-04-28",
+            "submission": "2025-05-01",
+            "notification": "2025-07-10",
+            "camera-ready": "2025-08-14"
+          },
+          "sources": [
+            "https://easychair.org/cfp/CANS2025"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "New submissions were accepted through April 28 AoE. Updates to existing submissions were allowed through May 1 AoE."
+        },
+        {
+          "id": "2026",
+          "label": "2026",
+          "url": "https://uow-ic2.github.io/cans2026/",
+          "location": "Wollongong, Australia",
+          "deadlines": {
+            "submission": "2026-06-19",
+            "camera-ready": "2026-09-12"
+          },
+          "sources": [
+            "https://uow-ic2.github.io/cans2026/",
+            "https://www.ieee-security.org/Calendar/cfps/cfp-CANS2026.html"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Paper submission was extended from June 10. The news update supersedes the original August 10 notification date and gives only an approximate date of August 12."
+        },
+        {
+          "id": "2027",
+          "label": "2027",
+          "url": "https://uow-ic2.github.io/cans2026/",
+          "deadlines": {
+            "submission-projected": "2027-04-16"
+          },
+          "sources": [
+            "https://2024.cansconference.org/call-for-papers",
+            "https://easychair.org/cfp/CANS2025",
+            "https://www.ieee-security.org/Calendar/cfps/cfp-CANS2026.html"
+          ],
+          "verifiedOn": "2026-12-07",
+          "notes": "Estimate: Friday before the April 17 median of the original April 14, April 17 and June 10 submission cutoffs. The 2025 value is the original cutoff for new submissions."
+        }
+      ]
     }
   ]
 }
