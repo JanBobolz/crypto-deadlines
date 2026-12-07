@@ -1,5 +1,5 @@
 export const DEADLINE_TYPES = {
-  registration: { label: 'Registration', emoji: '📝' },
+  registration: { label: 'Registration', emoji: '🙋' },
   submission: { label: 'Submission', emoji: '📤' },
   'submission-projected': { label: 'Submission (estimated)', emoji: '❓' },
   'early-reject': { label: 'Early reject', emoji: '🙅', secondary: true },
