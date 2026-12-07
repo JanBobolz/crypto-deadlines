@@ -326,8 +326,16 @@ function deadlineLabel(type, className = '') {
 
 function eventTime(event) { return event.hasTime ? timeFormat.format(event.date) : ''; }
 
+function needsTooltip(button) {
+  return getComputedStyle(button.querySelector('.event-type')).display === 'none';
+}
+
 function positionDetails() {
   if (!activeButton || details.hidden) return;
+  if (!pinned && !needsTooltip(activeButton)) {
+    closeDetails(details.contains(document.activeElement));
+    return;
+  }
   const rect = activeButton.getBoundingClientRect();
   const viewport = scroll.getBoundingClientRect();
   if (rect.bottom < viewport.top + 34 || rect.top > viewport.bottom) { closeDetails(); return; }
@@ -359,6 +367,7 @@ function closeDetails(restoreFocus = false) {
 }
 
 function showDetails(button, event, pin = false) {
+  if (!pin && !needsTooltip(button)) return;
   clearTimeout(closeTimer);
   if (activeButton === button && !details.hidden && pinned === pin) return;
   closeDetails();
