@@ -2340,6 +2340,208 @@
       ]
     },
     {
+      "id": "sac",
+      "shortName": "SAC",
+      "name": "SAC",
+      "url": "https://sacworkshop.org/",
+      "editions": [
+        {
+          "id": "2024-round-1",
+          "label": "2024 · Round 1",
+          "url": "https://sacworkshop.org/SAC24/",
+          "location": "Montréal, Québec, Canada",
+          "deadlines": {
+            "submission": "2024-02-07T23:59:00-12:00",
+            "notification": "2024-03-20"
+          },
+          "sources": [
+            "https://sacworkshop.org/SAC24/cfp.html"
+          ],
+          "verifiedOn": "2026-12-08"
+        },
+        {
+          "id": "2024-round-2",
+          "label": "2024 · Round 2",
+          "url": "https://sacworkshop.org/SAC24/",
+          "location": "Montréal, Québec, Canada",
+          "deadlines": {
+            "submission": "2024-05-07T23:59:00-12:00",
+            "notification": "2024-06-20"
+          },
+          "sources": [
+            "https://sacworkshop.org/SAC24/cfp.html"
+          ],
+          "verifiedOn": "2026-12-08"
+        },
+        {
+          "id": "2025-round-1",
+          "label": "2025 · Round 1",
+          "url": "https://sacworkshop.org/SAC25/",
+          "location": "Toronto, Ontario, Canada",
+          "deadlines": {
+            "submission": "2025-01-27T23:59:00-12:00",
+            "notification": "2025-03-13"
+          },
+          "sources": [
+            "https://sacworkshop.org/SAC25/cfp.html"
+          ],
+          "verifiedOn": "2026-12-08"
+        },
+        {
+          "id": "2025-round-2",
+          "label": "2025 · Round 2",
+          "url": "https://sacworkshop.org/SAC25/",
+          "location": "Toronto, Ontario, Canada",
+          "deadlines": {
+            "submission": "2025-05-07T23:59:00-12:00",
+            "notification": "2025-06-20"
+          },
+          "sources": [
+            "https://sacworkshop.org/SAC25/cfp.html"
+          ],
+          "verifiedOn": "2026-12-08"
+        },
+        {
+          "id": "2026-round-1",
+          "label": "2026 · Round 1",
+          "url": "https://sacworkshop.org/SAC26/",
+          "location": "Ottawa, Ontario, Canada",
+          "deadlines": {
+            "submission": "2026-02-02T23:59:00-12:00",
+            "notification": "2026-03-19"
+          },
+          "sources": [
+            "https://sacworkshop.org/SAC26/cfp.html"
+          ],
+          "verifiedOn": "2026-12-08"
+        },
+        {
+          "id": "2026-round-2",
+          "label": "2026 · Round 2",
+          "url": "https://sacworkshop.org/SAC26/",
+          "location": "Ottawa, Ontario, Canada",
+          "deadlines": {
+            "submission": "2026-05-11T23:59:00-12:00",
+            "notification": "2026-06-29"
+          },
+          "sources": [
+            "https://sacworkshop.org/SAC26/cfp.html"
+          ],
+          "verifiedOn": "2026-12-08",
+          "internal-notes": "The official call postpones notification from June 25 to June 29; retain the updated date."
+        },
+        {
+          "id": "2027-round-1",
+          "label": "2027 · Round 1",
+          "location": "Victoria, British Columbia, Canada",
+          "deadlines": {
+            "submission-projected": "2027-02-01"
+          },
+          "sources": [
+            "https://sacworkshop.org/SAC24/cfp.html",
+            "https://sacworkshop.org/SAC25/cfp.html",
+            "https://sacworkshop.org/SAC26/cfp.html",
+            "https://sacworkshop.org/",
+            "https://sacworkshop.org/history.html"
+          ],
+          "verifiedOn": "2026-12-08",
+          "internal-notes": "Estimate: Round 1 median of February 7 (2024), January 27 (2025), and February 2 (2026) is February 2. Two of three submissions fell on Monday; the nearest Monday in 2027 is February 1. The official site confirms the 2027 host but does not announce submission dates. Use only the comparable two-cycle format introduced in 2024; exclude earlier single-cycle editions. Recheck for the 2027 call."
+        },
+        {
+          "id": "2027-round-2",
+          "label": "2027 · Round 2",
+          "location": "Victoria, British Columbia, Canada",
+          "deadlines": {
+            "submission-projected": "2027-05-07"
+          },
+          "sources": [
+            "https://sacworkshop.org/SAC24/cfp.html",
+            "https://sacworkshop.org/SAC25/cfp.html",
+            "https://sacworkshop.org/SAC26/cfp.html",
+            "https://sacworkshop.org/",
+            "https://sacworkshop.org/history.html"
+          ],
+          "verifiedOn": "2026-12-08",
+          "internal-notes": "Estimate: Round 2 median of May 7 (2024), May 7 (2025), and May 11 (2026) is May 7, a Friday in 2027. No strict weekday majority. The official site confirms the 2027 host but does not announce submission dates. Use only the comparable two-cycle format introduced in 2024; exclude earlier single-cycle editions. Recheck for the 2027 call."
+        }
+      ]
+    },
+    {
+      "id": "scn",
+      "shortName": "SCN",
+      "name": "SCN",
+      "url": "https://scn.unisa.it/scn26/",
+      "editions": [
+        {
+          "id": "2022",
+          "label": "2022",
+          "url": "https://scn.unisa.it/scn22/",
+          "location": "Amalfi, Italy",
+          "deadlines": {
+            "submission": "2022-05-01T23:59:00-12:00",
+            "notification": "2022-06-17",
+            "camera-ready": "2022-07-01"
+          },
+          "notes": "Submission deadline extended from April 24 to May 1 AoE.",
+          "sources": [
+            "https://scn.unisa.it/scn22/index.php/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-08"
+        },
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://scn.unisa.it/scn24/",
+          "location": "Amalfi, Italy",
+          "deadlines": {
+            "submission": "2024-05-06T23:59:00-12:00",
+            "notification": "2024-07-02",
+            "camera-ready": "2024-07-17"
+          },
+          "notes": "Submission deadline extended from April 24 to May 6 AoE. Revisions to submitted papers were possible until May 9.",
+          "sources": [
+            "https://scn.unisa.it/scn24/index.php/call-for-papers/",
+            "https://scn.unisa.it/scn24/"
+          ],
+          "verifiedOn": "2026-12-08",
+          "internal-notes": "The call strikes through elapsed dates, including the final May 6 submission cutoff and May 9 revision window. May 9 is described only as revisions, not a deadline for new submissions. The homepage confirms notifications were sent July 2, superseding June 24."
+        },
+        {
+          "id": "2026",
+          "label": "2026",
+          "url": "https://scn.unisa.it/scn26/",
+          "location": "Amalfi, Italy",
+          "deadlines": {
+            "submission": "2026-03-14T23:59:00-12:00",
+            "notification": "2026-05-08",
+            "camera-ready": "2026-06-05"
+          },
+          "notes": "Submission deadline extended from February 28 to March 14 AoE.",
+          "sources": [
+            "https://scn.unisa.it/scn26/index.php/call-for-papers/",
+            "https://scn.unisa.it/scn26/index.php/dates-and-deadlines/",
+            "https://scn.unisa.it/scn26/index.php/submission-instructions-for-accepted-papers/"
+          ],
+          "verifiedOn": "2026-12-08",
+          "internal-notes": "The dates page explicitly marks submission AoE. The call still gives May 28 for camera-ready; the dates page and accepted-paper instructions supersede it with June 5. Author/conference registration is not paper or abstract registration and is omitted."
+        },
+        {
+          "id": "2028",
+          "label": "2028",
+          "deadlines": {
+            "submission-projected": "2028-04-24"
+          },
+          "sources": [
+            "https://scn.unisa.it/scn22/index.php/call-for-papers/",
+            "https://scn.unisa.it/scn24/index.php/call-for-papers/",
+            "https://scn.unisa.it/scn26/index.php/call-for-papers/"
+          ],
+          "verifiedOn": "2026-12-08",
+          "internal-notes": "Estimate for the next biennial edition; no official 2028 call found. Median of original submission cutoffs April 24 (2022), April 24 (2024), and February 28 (2026) is April 24, a Monday in 2028. No strict weekday majority. Final extensions are retained in history but excluded from this planning estimate to avoid anticipating an extension. The lone earlier 2026 cutoff does not establish a new schedule; an earlier deadline remains possible."
+        }
+      ]
+    },
+    {
       "id": "cans",
       "shortName": "CANS",
       "name": "CANS",
