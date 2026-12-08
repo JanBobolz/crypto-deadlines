@@ -1416,6 +1416,12 @@ main {
   margin-left: auto;
 }
 
+@media(max-height:700px) {
+  .calendar-update-note {
+    display: none;
+  }
+}
+
 .calendar-footer-links a {
   text-decoration: none;
   text-underline-offset: 3px;
