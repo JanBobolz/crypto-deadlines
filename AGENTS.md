@@ -12,7 +12,7 @@ Never copy deadlines into another year as confirmed or substitute an aggregator'
 
 Keep at least two years of actual submission history for every venue, including each round or journal issue. Retain final extended submission dates when officially announced. Multiple submission rounds are separate editions. Use `registration` for paper or abstract registration, `early-reject` for preliminary rejection notifications, `rebuttal` for the end of the rebuttal period, and `notification` for the final decision. Additional review-stage dates can go in `notes`.
 
-Preserve stable venue and edition IDs because preferences reference them. Use commonly used venue names rather than expanded official titles; `shortName` may be a shorter abbreviation. See [README.md](README.md#json-format) for the full JSON format. Do not restore mock data or sample disclaimers.
+Preserve stable venue and edition IDs because preferences reference them. Use commonly used venue names in `name`; `shortName` may be a shorter abbreviation. Store the full official title in `officialName`, which is metadata and is not displayed on the site or included in iCalendar exports. See [README.md](README.md#json-format) for the full JSON format. Do not restore mock data or sample disclaimers.
 
 ## Estimating future deadlines
 

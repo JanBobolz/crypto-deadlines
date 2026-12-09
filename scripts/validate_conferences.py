@@ -87,9 +87,9 @@ def validate(data):
     for i, venue in enumerate(data['venues']):
         path = f'$.venues[{i}]'
         object_fields(venue, {'id', 'name', 'shortName', 'editions'},
-                      {'alternativeName', 'description', 'url'}, path)
+                      {'officialName', 'alternativeName', 'description', 'url'}, path)
         unique_id(venue['id'], venue_ids, f'{path}.id')
-        for field in ('name', 'shortName', 'alternativeName', 'description'):
+        for field in ('name', 'shortName', 'officialName', 'alternativeName', 'description'):
             if field in venue:
                 text(venue[field], f'{path}.{field}')
         if 'url' in venue:

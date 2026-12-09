@@ -40,7 +40,8 @@ class ConferenceValidationTests(unittest.TestCase):
 
     def test_optional_metadata_and_unknown_deadlines(self):
         validate(self.data)
-        self.venue.update(alternativeName='Another name', description='A conference',
+        self.venue.update(officialName='International Cryptology Conference',
+                          alternativeName='Another name', description='A conference',
                           url='https://example.org/')
         self.edition.update(sources=['https://example.org/cfp'], verifiedOn='2026-12-06')
         self.edition['internal-notes'] = 'Estimate based on the last three editions.'
@@ -51,6 +52,9 @@ class ConferenceValidationTests(unittest.TestCase):
         cases = [
             (self.data, 'schemaVersion', True, '$.schemaVersion'),
             (self.venue, 'name', '', '$.venues[0].name'),
+            (self.venue, 'officialName', '   ', '$.venues[0].officialName'),
+            (self.venue, 'officialName', None, '$.venues[0].officialName'),
+            (self.venue, 'officialName', 123, '$.venues[0].officialName'),
             (self.venue, 'topics', [], '$.venues[0]'),
             (self.venue, 'url', 'javascript:alert(1)', '$.venues[0].url'),
             (self.edition, 'sources', 'https://example.org/', '$.venues[0].editions[0].sources'),

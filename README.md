@@ -14,6 +14,7 @@ Conference data lives in [`data/conferences.json`](data/conferences.json), organ
       "id": "crypto",
       "shortName": "Crypto",
       "name": "Crypto",
+      "officialName": "International Cryptology Conference",
       "url": "https://crypto.iacr.org/",
       "editions": [
         {
@@ -38,6 +39,7 @@ Conference data lives in [`data/conferences.json`](data/conferences.json), organ
 | --- | --- |
 | `schemaVersion` | Required; currently `1`. |
 | Venue `id`, `shortName`, `name` | Required stable identifier, compact label, and commonly used venue name. Venue IDs must be unique. |
+| Venue `officialName` | Optional nonempty full official title, stored as metadata and not displayed on the site or included in iCalendar exports. |
 | Venue `editions` | Required list of editions or submission rounds. |
 | Edition `id`, `label` | Required stable identifier, unique within its venue, and readable name. |
 | Edition `deadlines` | Required object containing known deadline dates; may be empty. |

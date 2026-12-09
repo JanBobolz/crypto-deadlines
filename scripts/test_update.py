@@ -13,6 +13,7 @@ class CalendarTests(unittest.TestCase):
             'schemaVersion': 1,
             'venues': [{
                 'id': 'example', 'name': 'Example', 'shortName': 'Ex',
+                'officialName': 'International Example Conference',
                 'editions': [{
                     'id': '2027', 'label': '2027, round 1',
                     'url': 'https://example.org/2027/',
@@ -60,6 +61,7 @@ class CalendarTests(unittest.TestCase):
         self.assertNotIn('URL:', projected)
         self.assertNotIn('Other deadlines:', projected)
         self.assertNotIn('Do not export', calendar)
+        self.assertNotIn('International Example Conference', calendar)
 
     def test_unicode_line_folding_and_text_escaping(self):
         name = '安全📤,;\\\r\n' * 30

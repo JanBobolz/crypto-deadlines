@@ -5,6 +5,7 @@
       "id": "crypto",
       "shortName": "Crypto",
       "name": "Crypto",
+      "officialName": "International Cryptology Conference",
       "url": "https://crypto.iacr.org/",
       "editions": [
         {
@@ -96,6 +97,7 @@
       "id": "eurocrypt",
       "shortName": "EC",
       "name": "Eurocrypt",
+      "officialName": "International Conference on the Theory and Applications of Cryptographic Techniques",
       "url": "https://eurocrypt.iacr.org/",
       "editions": [
         {
@@ -200,6 +202,7 @@
       "id": "asiacrypt",
       "shortName": "AC",
       "name": "Asiacrypt",
+      "officialName": "International Conference on the Theory and Application of Cryptology and Information Security",
       "url": "https://asiacrypt.iacr.org/",
       "editions": [
         {
@@ -291,6 +294,7 @@
       "id": "ccs",
       "shortName": "CCS",
       "name": "CCS",
+      "officialName": "ACM Conference on Computer and Communications Security",
       "url": "https://www.sigsac.org/ccs.html",
       "editions": [
         {
@@ -411,6 +415,7 @@
       "id": "asiaccs",
       "shortName": "AsiaCCS",
       "name": "AsiaCCS",
+      "officialName": "ACM Asia Conference on Computer and Communications Security",
       "url": "https://asiaccs2027.cityu.edu.mo/",
       "editions": [
         {
@@ -526,6 +531,7 @@
       "id": "sp",
       "shortName": "S&P",
       "name": "S&P",
+      "officialName": "IEEE Symposium on Security and Privacy",
       "alternativeName": "Oakland",
       "url": "https://sp2027.ieee-security.org/",
       "editions": [
@@ -649,6 +655,7 @@
       "id": "eurosp",
       "shortName": "EuroS&P",
       "name": "EuroS&P",
+      "officialName": "IEEE European Symposium on Security and Privacy",
       "url": "https://eurosp2027.ieee-security.org/",
       "editions": [
         {
@@ -727,6 +734,7 @@
       "id": "fc",
       "shortName": "FC",
       "name": "Financial Crypto",
+      "officialName": "International Conference on Financial Cryptography and Data Security",
       "url": "https://ifca.ai/",
       "editions": [
         {
@@ -816,6 +824,7 @@
       "id": "acns",
       "shortName": "ACNS",
       "name": "ACNS",
+      "officialName": "International Conference on Applied Cryptography and Network Security",
       "url": "https://link.springer.com/conference/acns",
       "editions": [
         {
@@ -928,6 +937,7 @@
       "id": "pkc",
       "shortName": "PKC",
       "name": "PKC",
+      "officialName": "IACR International Conference on Practice and Theory of Public-Key Cryptography",
       "url": "https://pkc.iacr.org/",
       "editions": [
         {
@@ -1019,6 +1029,7 @@
       "id": "tcc",
       "shortName": "TCC",
       "name": "TCC",
+      "officialName": "Theory of Cryptography Conference",
       "url": "https://tcc.iacr.org/",
       "editions": [
         {
@@ -1107,6 +1118,7 @@
       "id": "cic",
       "shortName": "CiC",
       "name": "CiC",
+      "officialName": "IACR Communications in Cryptology",
       "description": "The new IACR journal",
       "url": "https://cic.iacr.org/",
       "editions": [
@@ -1281,6 +1293,7 @@
       "id": "esorics",
       "shortName": "ESORICS",
       "name": "ESORICS",
+      "officialName": "European Symposium on Research in Computer Security",
       "url": "https://conf.laas.fr/esorics/",
       "editions": [
         {
@@ -1382,6 +1395,7 @@
       "id": "usenix-security",
       "shortName": "USENIX",
       "name": "USENIX Security",
+      "officialName": "USENIX Security Symposium",
       "url": "https://www.usenix.org/conferences/security",
       "editions": [
         {
@@ -1513,6 +1527,7 @@
       "id": "csf",
       "shortName": "CSF",
       "name": "CSF",
+      "officialName": "IEEE Computer Security Foundations Symposium",
       "url": "https://www.ieee-security.org/TC/CSF2027/",
       "editions": [
         {
@@ -1667,6 +1682,7 @@
       "id": "secrypt",
       "shortName": "SECRYPT",
       "name": "SECRYPT",
+      "officialName": "International Conference on Security and Cryptography",
       "url": "https://secrypt.scitevents.org/",
       "editions": [
         {
@@ -1765,6 +1781,7 @@
       "id": "latincrypt",
       "shortName": "Latincrypt",
       "name": "Latincrypt",
+      "officialName": "International Conference on Cryptology and Information Security in Latin America",
       "url": "https://latincrypt.net/editions",
       "editions": [
         {
@@ -1821,6 +1838,7 @@
       "id": "ares",
       "shortName": "ARES",
       "name": "ARES",
+      "officialName": "International Conference on Availability, Reliability and Security",
       "url": "https://www.ares-conference.eu/",
       "editions": [
         {
@@ -1896,6 +1914,7 @@
       "id": "ndss",
       "shortName": "NDSS",
       "name": "NDSS",
+      "officialName": "Network and Distributed System Security Symposium",
       "url": "https://www.ndss-symposium.org/",
       "editions": [
         {
@@ -2037,6 +2056,7 @@
       "id": "ct-rsa",
       "shortName": "CT-RSA",
       "name": "CT-RSA",
+      "officialName": "Cryptographers' Track at the RSA Conference",
       "url": "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/",
       "alternativeName": "CT-RSAC",
       "editions": [
@@ -2109,6 +2129,7 @@
       "id": "pets",
       "shortName": "PETS",
       "name": "PETS",
+      "officialName": "Privacy Enhancing Technologies Symposium",
       "url": "https://petsymposium.org/",
       "alternativeName": "PoPETs",
       "editions": [
@@ -2343,6 +2364,7 @@
       "id": "sac",
       "shortName": "SAC",
       "name": "SAC",
+      "officialName": "International Conference on Selected Areas in Cryptography",
       "url": "https://sacworkshop.org/",
       "editions": [
         {
@@ -2470,6 +2492,7 @@
       "id": "scn",
       "shortName": "SCN",
       "name": "SCN",
+      "officialName": "International Conference on Security and Cryptography for Networks",
       "url": "https://scn.unisa.it/scn26/",
       "editions": [
         {
@@ -2545,6 +2568,7 @@
       "id": "cans",
       "shortName": "CANS",
       "name": "CANS",
+      "officialName": "International Conference on Cryptology and Network Security",
       "url": "https://uow-ic2.github.io/cans2026/",
       "editions": [
         {
