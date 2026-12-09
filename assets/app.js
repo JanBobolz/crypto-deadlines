@@ -696,6 +696,15 @@ months.forEach((month, index) => {
   monthSelect.append(option);
 });
 $('#timezone-label').textContent = `Times in ${Intl.DateTimeFormat().resolvedOptions().timeZone || 'your local timezone'}`;
+const compactFooter = matchMedia('(max-width: 600px)');
+function updateFooterLabels() {
+  for (const option of weekStartSelect.options) {
+    const day = option.value === 'sunday' ? 'Sunday' : 'Monday';
+    option.textContent = compactFooter.matches ? `First: ${day}` : `Week starts on ${day}`;
+  }
+}
+updateFooterLabels();
+compactFooter.addEventListener('change', updateFooterLabels);
 const icalDialog = $('#ical-dialog');
 const icalUrl = new URL('../conferences.ical', import.meta.url).href;
 $('#ical-link').href = icalUrl;

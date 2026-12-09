@@ -1498,8 +1498,33 @@ main {
 }
 
 @media(max-width:600px) {
+  .calendar-footer {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  #week-start {
+    flex-shrink: 0;
+  }
+
   .calendar-footer-links {
-    margin-left: 0;
+    flex-wrap: nowrap;
+    gap: 6px;
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  #timezone-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #subscribe-ical {
+    padding: 6px;
+  }
+
+  .calendar-update-note, .ical-label-prefix {
+    display: none;
   }
 }
 
