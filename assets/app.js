@@ -645,10 +645,18 @@ function render() {
       number.dateTime = key;
       if (isToday) number.setAttribute('aria-current', 'date');
       if (date.getDate() === 1) number.append(element('span', 'date-month', shortMonth.format(date)));
+      const dayEvents = byDay.get(key) || [];
+      if (key > dayKey(today) && dayEvents.length) {
+        // Compare calendar dates in UTC so daylight-saving changes cannot shift the count.
+        const daysUntil = (Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) -
+          Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())) / 86400000;
+        const weeks = Math.floor(daysUntil / 7);
+        number.append(element('span', 'day-relative', `(${weeks ? `${weeks}w ` : ''}${daysUntil % 7}d)`));
+      }
       cell.append(number);
       if (isToday) cell.append(element('span', 'today-caption', 'TODAY'));
       const items = element('div', 'events');
-      for (const event of byDay.get(key) || []) {
+      for (const event of dayEvents) {
         items.append(calendarEventButton(event));
       }
       cell.append(items);
