@@ -33,7 +33,7 @@ Keep the README limited to the general goal and conference JSON format. Put impl
 
 ## Behavior to preserve
 
-- The calendar spans the start of the same month last year through the same date next year. Clamp February 29 to February 28 when necessary. Start the view at the current month.
+- The calendar spans the start of the same month last year through the same date next year. Clamp February 29 to February 28 when necessary. Start the view at the current month after data loads and the calendar has a visible layout, including on reload. Keep the initial scroll pending while the calendar is hidden or has no height; later view switches and resizes preserve the user's position. Browser scroll restoration is disabled so it cannot overwrite the initial month.
 - Date-only deadlines preserve their calendar date without inventing a time. Timed deadlines use the visitor's time zone. Unknown dates and times produce no placeholder messages.
 - Weeks start on Monday by default. The calendar footer allows switching the first day to Sunday. All seven columns fit the viewport. The month rail appears only at widths of at least 1200px.
 - At widths up to 600px, keep the footer on one line: hide the update notice, shorten the week picker to First: Monday/Sunday and the subscription button to iCal, and retain the Times in timezone prefix. Truncate unusually long timezone names when needed.

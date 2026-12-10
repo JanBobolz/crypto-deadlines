@@ -2,6 +2,9 @@ import { DEADLINE_TYPES, dayKey, localDay, calendarRange, flattenVenues, deadlin
 
 import { PREFERENCES_KEY, emptyPreferences, parsePreferences, toggleStar, toggleHiddenVenue } from './preferences.js';
 
+// The calendar chooses its starting month; reload restoration must not override it.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
 const $ = selector => document.querySelector(selector);
 const locale = navigator.language || 'en-GB';
 const today = localDay();
@@ -157,7 +160,7 @@ function setView() {
     if (link.dataset.view === (venues ? 'venues' : 'calendar')) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  if (!venues) { placeMonthLabels(); updateVisibleMonth(); }
+  if (!venues) { initializeCalendarScroll(); placeMonthLabels(); updateVisibleMonth(); }
   else if (ready && location.hash.startsWith('#venues/')) {
     let venueId;
     try { venueId = decodeURIComponent(location.hash.slice('#venues/'.length)); } catch { return; }
@@ -592,6 +595,15 @@ function renderWeekdays() {
   $('#weekdays').replaceChildren(...headers);
 }
 
+function initializeCalendarScroll() {
+  if (!initialView || !ready || !scroll.clientHeight) return;
+  const current = body.querySelector(`[data-date="${dayKey(today).slice(0, 7)}-01"]`);
+  if (!current?.getClientRects().length) return;
+  // Hidden views have no row offsets. Keep initialization pending until layout exists.
+  scroll.scrollTop = current.parentElement.offsetTop;
+  initialView = false;
+}
+
 function render() {
   closeDetails();
   const previousScroll = $('.calendar-shell').hidden ? savedCalendarScroll : scroll.scrollTop;
@@ -648,14 +660,9 @@ function render() {
   updateSearchStatus();
   const anchor = visibleDate && body.querySelector(`[data-date="${visibleDate}"]`);
   scroll.scrollTop = anchor ? anchor.parentElement.offsetTop + rowOffset : previousScroll;
+  initializeCalendarScroll();
   placeMonthLabels();
   updateVisibleMonth();
-  if (initialView) {
-    initialView = false;
-    const current = body.querySelector(`[data-date="${dayKey(today).slice(0, 7)}-01"]`);
-    scroll.scrollTop = current?.parentElement.offsetTop || 0;
-    updateVisibleMonth();
-  }
 }
 
 async function load() {
@@ -824,6 +831,7 @@ scroll.addEventListener('scroll', () => {
   });
 }, { passive: true });
 const calendarResizeObserver = new ResizeObserver(() => {
+  initializeCalendarScroll();
   placeMonthLabels();
   updateVisibleMonth();
   positionDetails();
