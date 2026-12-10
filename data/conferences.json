@@ -503,7 +503,7 @@
             "https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html",
             "https://asiaccs2027.cityu.edu.mo/important-dates/index.html"
           ],
-          "verifiedOn": "2026-12-09"
+          "verifiedOn": "2026-12-10"
         },
         {
           "id": "2027-round-2",
@@ -522,7 +522,7 @@
             "https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html",
             "https://asiaccs2027.cityu.edu.mo/important-dates/index.html"
           ],
-          "verifiedOn": "2026-12-09",
+          "verifiedOn": "2026-12-10",
           "internal-notes": "The important-dates page lists February 10 for first-round major revisions, while the call for papers lists February 12; use the call and recheck this discrepancy."
         }
       ]
@@ -1626,26 +1626,26 @@
           "label": "2027 · Fall cycle",
           "url": "https://www.ieee-security.org/TC/CSF2027/",
           "deadlines": {
-            "submission": "2026-10-15",
-            "notification": "2026-12-14"
+            "submission": "2026-10-15T23:59:00-12:00",
+            "notification": "2026-12-14T23:59:00-12:00"
           },
           "sources": [
             "https://www.ieee-security.org/TC/CSF2027/cfp.html"
           ],
-          "verifiedOn": "2026-12-09"
+          "verifiedOn": "2026-12-10"
         },
         {
           "id": "2027-winter-cycle",
           "label": "2027 · Winter cycle",
           "url": "https://www.ieee-security.org/TC/CSF2027/",
           "deadlines": {
-            "submission": "2027-01-28",
-            "notification": "2027-04-05"
+            "submission": "2027-01-28T23:59:00-12:00",
+            "notification": "2027-04-05T23:59:00-12:00"
           },
           "sources": [
             "https://www.ieee-security.org/TC/CSF2027/cfp.html"
           ],
-          "verifiedOn": "2026-12-07"
+          "verifiedOn": "2026-12-10"
         },
         {
           "id": "2028-summer-cycle",
@@ -2281,7 +2281,7 @@
           "sources": [
             "https://petsymposium.org/cfp27.php"
           ],
-          "verifiedOn": "2026-12-07"
+          "verifiedOn": "2026-12-10"
         },
         {
           "id": "2027-issue-3",
