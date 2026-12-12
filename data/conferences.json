@@ -78,18 +78,18 @@
           "label": "2027",
           "url": "https://crypto.iacr.org/2027/",
           "deadlines": {
-            "submission-projected": "2027-02-11"
+            "registration": "2027-02-04T23:59:00-12:00",
+            "submission": "2027-02-11T23:59:00-12:00",
+            "early-reject": "2027-03-28T23:59:00-12:00",
+            "rebuttal": "2027-04-04T23:59:00-12:00",
+            "notification": "2027-05-07T23:59:00-12:00",
+            "camera-ready": "2027-06-08T23:59:00-12:00"
           },
           "sources": [
-            "https://crypto.iacr.org/2022/callforpapers.php",
-            "https://crypto.iacr.org/2023/importantdates.php",
-            "https://crypto.iacr.org/2024/papersubmission.php",
-            "https://crypto.iacr.org/2025/callforpapers.php",
-            "https://crypto.iacr.org/2026/callforpapers.php",
             "https://crypto.iacr.org/2027/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06",
-          "internal-notes": "Estimate: 2022–2026 median February 13, adjusted to the nearest Thursday (3/5 deadlines). The visible 2027 call still says dates will be announced; ignore unfinished metadata dates."
+          "verifiedOn": "2026-12-12",
+          "location": "Santa Barbara, CA, USA"
         }
       ]
     },
