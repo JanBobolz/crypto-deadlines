@@ -45,7 +45,7 @@ try {
   storageNotice('Preferences cannot be loaded from this browser. Changes will still work for this session.');
 }
 let range = calendarRange(today, weekStart());
-const rangeStart = dayKey(range.start);
+let rangeStart = dayKey(range.start);
 const rangeEnd = dayKey(range.end);
 
 function storageNotice(message) {
@@ -556,6 +556,7 @@ function goToMonth(index) {
 function calendarEventButton(event) {
   const starred = venueStarred(event.venue.id);
   const button = element('button', `event ${event.type}${starred ? ' starred' : ''}`);
+  button.classList.toggle('passed', deadlinePassed(event));
   button.type = 'button';
   button.dataset.event = event.id;
   button.setAttribute('aria-haspopup', 'dialog');
@@ -597,7 +598,7 @@ function renderWeekdays() {
 
 function initializeCalendarScroll() {
   if (!initialView || !ready || !scroll.clientHeight) return;
-  const current = body.querySelector(`[data-date="${dayKey(today).slice(0, 7)}-01"]`);
+  const current = body.querySelector(`[data-date^="${dayKey(today).slice(0, 7)}"]:not(.outside)`);
   if (!current?.getClientRects().length) return;
   // Hidden views have no row offsets. Keep initialization pending until layout exists.
   scroll.scrollTop = current.parentElement.offsetTop;
@@ -615,6 +616,8 @@ function render() {
     visibleDate = row?.querySelector('.day:not(.outside)')?.dataset.date;
     rowOffset = previousScroll - (row?.offsetTop ?? previousScroll);
     range = calendarRange(today, firstDay);
+    rangeStart = dayKey(range.start);
+    renderMonthPicker();
     renderWeekdays();
     lastSearchResultId = null;
   }
@@ -701,15 +704,19 @@ async function load() {
   }
 }
 
-// Include the full month one year ago through the year ahead.
-for (let cursor = new Date(range.start); cursor <= range.end; cursor = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 1, 12)) {
-  months.push({ key: dayKey(cursor).slice(0, 7), date: cursor });
+function renderMonthPicker() {
+  months.length = 0;
+  const options = [];
+  for (let cursor = new Date(range.start.getFullYear(), range.start.getMonth(), 1, 12);
+      cursor <= range.end; cursor = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 1, 12)) {
+    const option = element('option', '', monthFormat.format(cursor));
+    option.value = String(months.length);
+    months.push({ key: dayKey(cursor).slice(0, 7), date: cursor });
+    options.push(option);
+  }
+  monthSelect.replaceChildren(...options);
 }
-months.forEach((month, index) => {
-  const option = element('option', '', monthFormat.format(month.date));
-  option.value = String(index);
-  monthSelect.append(option);
-});
+renderMonthPicker();
 $('#timezone-label').textContent = `Times in ${Intl.DateTimeFormat().resolvedOptions().timeZone || 'your local timezone'}`;
 const compactFooter = matchMedia('(max-width: 600px)');
 function updateFooterLabels() {
@@ -746,7 +753,7 @@ renderWeekdays();
 weekStartSelect.value = preferences.weekStartsOn;
 weekStartSelect.addEventListener('change', () => {
   savePreferences({ ...preferences, weekStartsOn: weekStartSelect.value, updatedAt: new Date().toISOString() });
-  if (ready) render();
+  if (ready) { render(); renderVenues(); }
 });
 $('#search').addEventListener('input', () => {
   lastSearchResultId = null;

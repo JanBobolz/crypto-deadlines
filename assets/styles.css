@@ -425,6 +425,10 @@ h1>span {
   box-shadow: 0 1px 5px #703f2016;
 }
 
+.event.passed {
+  opacity: .55;
+}
+
 .event strong {
   font-weight: 650;
 }

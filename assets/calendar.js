@@ -65,7 +65,8 @@ export function parseDeadline(value) {
 
 export function calendarRange(today = new Date(), weekStart = 1) {
   const current = localDay(today);
-  const start = new Date(current.getFullYear() - 1, current.getMonth(), 1, 12);
+  // Keep the three complete weeks preceding the current week.
+  const start = addDays(current, -((current.getDay() - weekStart + 7) % 7) - 21);
   const end = new Date(current);
   end.setFullYear(current.getFullYear() + 1, current.getMonth(), 1);
   end.setDate(Math.min(current.getDate(), new Date(end.getFullYear(), end.getMonth() + 1, 0).getDate()));
