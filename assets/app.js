@@ -96,6 +96,7 @@ function applyPreferences(next, preferenceKey) {
   replacement?.focus({ preventScroll: true });
 }
 
+// Retained for a future hiding UI; currently not rendered on conference cards.
 function hideControl(venue) {
   const hidden = venueHidden(venue.id);
   const button = element('button', 'hide-control', hidden ? 'Show' : 'Hide');
@@ -219,7 +220,6 @@ function conferenceCard(venue, { selectedEvent, onClose } = {}) {
   name.append(title);
   if (venue.description) name.append(element('p', 'details-name', venue.description));
   const controls = element('div', 'conference-controls');
-  controls.append(hideControl(venue));
   if (onClose) {
     const close = element('button', 'details-close', '×');
     close.type = 'button';
@@ -227,7 +227,8 @@ function conferenceCard(venue, { selectedEvent, onClose } = {}) {
     close.addEventListener('click', onClose);
     controls.append(close);
   }
-  heading.append(name, controls);
+  heading.append(name);
+  if (controls.childElementCount) heading.append(controls);
   header.append(heading);
   if (venueHidden(venue.id)) header.append(element('p', 'hidden-venue-note', 'Hidden from calendar'));
   card.append(header);
