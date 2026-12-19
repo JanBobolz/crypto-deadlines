@@ -391,7 +391,7 @@
             "https://www.sigsac.org/ccs/CCS2027/cfp.html",
             "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
           ],
-          "verifiedOn": "2026-12-17",
+          "verifiedOn": "2026-12-19",
           "internal-notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
         },
         {
@@ -800,7 +800,7 @@
           "sources": [
             "https://fc27.ifca.ai/cfp.html"
           ],
-          "verifiedOn": "2026-12-18"
+          "verifiedOn": "2026-12-19"
         },
         {
           "id": "2028",
@@ -1229,7 +1229,7 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-18"
+          "verifiedOn": "2026-12-19"
         },
         {
           "id": "2027-issue-1",
@@ -1242,7 +1242,7 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-18",
+          "verifiedOn": "2026-12-19",
           "internal-notes": "Estimate: first Monday of February, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
@@ -1758,7 +1758,7 @@
           "sources": [
             "https://secrypt.scitevents.org/ImportantDates.aspx?y=2027"
           ],
-          "verifiedOn": "2026-12-07"
+          "verifiedOn": "2026-12-19"
         },
         {
           "id": "2027-stage-2",
@@ -1773,7 +1773,7 @@
           "sources": [
             "https://secrypt.scitevents.org/ImportantDates.aspx?y=2027"
           ],
-          "verifiedOn": "2026-12-07"
+          "verifiedOn": "2026-12-19"
         }
       ]
     },
@@ -2106,7 +2106,7 @@
           "sources": [
             "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/"
           ],
-          "verifiedOn": "2026-12-07",
+          "verifiedOn": "2026-12-19",
           "notes": "The call labels the schedule tentative and gives the submission date in AoE without a clock time."
         },
         {
