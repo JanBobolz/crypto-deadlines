@@ -406,7 +406,7 @@
             "https://www.sigsac.org/ccs/CCS2027/cfp.html",
             "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
           ],
-          "verifiedOn": "2026-12-13",
+          "verifiedOn": "2026-12-20",
           "internal-notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
         }
       ]
@@ -800,7 +800,7 @@
           "sources": [
             "https://fc27.ifca.ai/cfp.html"
           ],
-          "verifiedOn": "2026-12-19"
+          "verifiedOn": "2026-12-20"
         },
         {
           "id": "2028",
@@ -1229,7 +1229,7 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-19"
+          "verifiedOn": "2026-12-20"
         },
         {
           "id": "2027-issue-1",
@@ -1645,7 +1645,7 @@
           "sources": [
             "https://www.ieee-security.org/TC/CSF2027/cfp.html"
           ],
-          "verifiedOn": "2026-12-10"
+          "verifiedOn": "2026-12-20"
         },
         {
           "id": "2028-summer-cycle",
@@ -2464,7 +2464,7 @@
           "sources": [
             "https://sacworkshop.org/SAC27/cfp.html"
           ],
-          "verifiedOn": "2026-12-13",
+          "verifiedOn": "2026-12-20",
           "url": "https://sacworkshop.org/SAC27/"
         },
         {
@@ -2478,7 +2478,7 @@
           "sources": [
             "https://sacworkshop.org/SAC27/cfp.html"
           ],
-          "verifiedOn": "2026-12-13",
+          "verifiedOn": "2026-12-20",
           "url": "https://sacworkshop.org/SAC27/"
         }
       ]
