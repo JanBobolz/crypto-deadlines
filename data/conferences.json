@@ -391,7 +391,7 @@
             "https://www.sigsac.org/ccs/CCS2027/cfp.html",
             "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
           ],
-          "verifiedOn": "2026-12-19",
+          "verifiedOn": "2026-12-21",
           "internal-notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
         },
         {
@@ -800,7 +800,7 @@
           "sources": [
             "https://fc27.ifca.ai/cfp.html"
           ],
-          "verifiedOn": "2026-12-20"
+          "verifiedOn": "2026-12-21"
         },
         {
           "id": "2028",
@@ -1229,7 +1229,7 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-20"
+          "verifiedOn": "2026-12-21"
         },
         {
           "id": "2027-issue-1",
@@ -1242,7 +1242,7 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-19",
+          "verifiedOn": "2026-12-21",
           "internal-notes": "Estimate: first Monday of February, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
@@ -1906,7 +1906,7 @@
           "sources": [
             "https://www.ares-conference.eu/open-calls/"
           ],
-          "verifiedOn": "2026-12-14",
+          "verifiedOn": "2026-12-21",
           "notes": "The call marks the paper submission deadline as firm. Accepted authors must register by June 13, 2027."
         }
       ]
@@ -2297,7 +2297,7 @@
           "sources": [
             "https://petsymposium.org/cfp27.php"
           ],
-          "verifiedOn": "2026-12-14"
+          "verifiedOn": "2026-12-21"
         },
         {
           "id": "2027-issue-4",
@@ -2312,7 +2312,7 @@
           "sources": [
             "https://petsymposium.org/cfp27.php"
           ],
-          "verifiedOn": "2026-12-14"
+          "verifiedOn": "2026-12-21"
         },
         {
           "id": "2028-issue-1",
