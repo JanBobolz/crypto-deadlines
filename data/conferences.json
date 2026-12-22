@@ -503,7 +503,7 @@
             "https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html",
             "https://asiaccs2027.cityu.edu.mo/important-dates/index.html"
           ],
-          "verifiedOn": "2026-12-12"
+          "verifiedOn": "2026-12-22"
         },
         {
           "id": "2027-round-2",
@@ -522,7 +522,7 @@
             "https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html",
             "https://asiaccs2027.cityu.edu.mo/important-dates/index.html"
           ],
-          "verifiedOn": "2026-12-12",
+          "verifiedOn": "2026-12-22",
           "internal-notes": "The important-dates page lists February 10 for first-round major revisions, while the call for papers lists February 12; use the call and recheck this discrepancy."
         }
       ]
@@ -632,7 +632,7 @@
             "https://sp2026.ieee-security.org/cfpapers.html",
             "https://sp2027.ieee-security.org/cfpapers.html"
           ],
-          "verifiedOn": "2026-12-06",
+          "verifiedOn": "2026-12-22",
           "internal-notes": "Estimate: 2025–2027 round median June 6, adjusted to Thursday (3/3 deadlines). Excludes the incompatible three-cycle 2024 edition."
         },
         {
@@ -646,7 +646,7 @@
             "https://sp2026.ieee-security.org/cfpapers.html",
             "https://sp2027.ieee-security.org/cfpapers.html"
           ],
-          "verifiedOn": "2026-12-06",
+          "verifiedOn": "2026-12-22",
           "internal-notes": "Estimate: 2025–2027 round median November 14, adjusted to Thursday (2/3 deadlines). The latest Tuesday alone does not establish a new weekday."
         }
       ]
@@ -800,7 +800,7 @@
           "sources": [
             "https://fc27.ifca.ai/cfp.html"
           ],
-          "verifiedOn": "2026-12-21"
+          "verifiedOn": "2026-12-22"
         },
         {
           "id": "2028",
@@ -1229,7 +1229,7 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-21"
+          "verifiedOn": "2026-12-22"
         },
         {
           "id": "2027-issue-1",
@@ -2018,8 +2018,8 @@
           "sources": [
             "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
           ],
-          "verifiedOn": "2026-12-07",
-          "notes": "Interactive discussion ends November 26. Major revision decisions are scheduled for January 25."
+          "verifiedOn": "2026-12-22",
+          "notes": "Interactive discussion ends November 26. Major revision resubmissions are due January 5, 2027, when minor revision decisions are also scheduled. Major revision decisions are scheduled for January 25."
         },
         {
           "id": "2028-summer-cycle",
