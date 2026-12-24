@@ -2632,6 +2632,80 @@
           "internal-notes": "Estimate: Friday before the April 17 median of the original April 14, April 17 and June 10 submission cutoffs. The 2025 value is the original cutoff for new submissions."
         }
       ]
+    },
+    {
+      "id": "africacrypt",
+      "shortName": "Africacrypt",
+      "name": "Africacrypt",
+      "officialName": "International Conference on Cryptology and Information Security",
+      "url": "https://www.africacrypt2027.ci/",
+      "editions": [
+        {
+          "id": "2024",
+          "label": "2024",
+          "url": "https://www.africacrypt2024.com/",
+          "location": "Douala, Cameroon",
+          "deadlines": {
+            "submission": "2024-03-01T23:59:00-12:00",
+            "notification": "2024-04-26",
+            "camera-ready": "2024-05-10"
+          },
+          "sources": [
+            "https://www.africacrypt2024.com/",
+            "https://www.africacrypt2024.com/technical-program/call-for-papers"
+          ],
+          "verifiedOn": "2026-12-24"
+        },
+        {
+          "id": "2025",
+          "label": "2025",
+          "url": "https://africacrypt2025.sciencesconf.org/",
+          "location": "Rabat, Morocco",
+          "deadlines": {
+            "submission": "2025-03-10T23:59:00-12:00",
+            "notification": "2025-05-01"
+          },
+          "sources": [
+            "https://africacrypt2025.sciencesconf.org/"
+          ],
+          "verifiedOn": "2026-12-24",
+          "notes": "The preproceedings version was due May 10, 2025."
+        },
+        {
+          "id": "2026",
+          "label": "2026",
+          "url": "https://www.africacrypt2026.tn/",
+          "location": "Hammamet, Tunisia",
+          "deadlines": {
+            "submission": "2026-03-10T23:59:00-12:00",
+            "notification": "2026-04-27",
+            "camera-ready": "2026-05-01"
+          },
+          "sources": [
+            "https://www.africacrypt2026.tn/call-for-paper/",
+            "https://www.africacrypt2026.tn/",
+            "https://easychair.org/cfp/Africacrypt2026"
+          ],
+          "verifiedOn": "2026-12-24",
+          "internal-notes": "The official call extends submission to March 10 and notification to April 27. The homepage announcement and EasyChair header still list March 8, and the EasyChair call text retains the original March 1 and April 20 dates."
+        },
+        {
+          "id": "2027",
+          "label": "2027",
+          "url": "https://www.africacrypt2027.ci/",
+          "location": "Abidjan, Côte d'Ivoire",
+          "deadlines": {
+            "submission": "2027-01-15T23:59:00-12:00",
+            "notification": "2027-04-15T23:59:00-12:00",
+            "camera-ready": "2027-05-01T23:59:00-12:00"
+          },
+          "sources": [
+            "https://www.africacrypt2027.ci/call-for-papers",
+            "https://www.africacrypt2027.ci/"
+          ],
+          "verifiedOn": "2026-12-24"
+        }
+      ]
     }
   ]
 }
