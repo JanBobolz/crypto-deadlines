@@ -88,7 +88,7 @@
           "sources": [
             "https://crypto.iacr.org/2027/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-12",
+          "verifiedOn": "2026-12-24",
           "location": "Santa Barbara, CA, USA"
         }
       ]
@@ -177,7 +177,7 @@
           "sources": [
             "https://eurocrypt.iacr.org/2027/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06"
+          "verifiedOn": "2026-12-24"
         },
         {
           "id": "2028",
@@ -901,7 +901,7 @@
           "sources": [
             "https://acns2027.isg.rhul.ac.uk/calls/papers/"
           ],
-          "verifiedOn": "2026-12-17"
+          "verifiedOn": "2026-12-24"
         },
         {
           "id": "2028-round-1",
@@ -1109,7 +1109,7 @@
             "https://tcc.iacr.org/2025/",
             "https://tcc.iacr.org/2026/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-06",
+          "verifiedOn": "2026-12-24",
           "internal-notes": "Estimate: 2022–2026 median May 24, adjusted to the nearest Tuesday (3/5 deadlines); alternating earlier/later dates support late May rather than continued movement earlier."
         }
       ]
