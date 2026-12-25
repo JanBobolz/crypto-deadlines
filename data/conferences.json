@@ -385,14 +385,18 @@
           "url": "https://www.sigsac.org/ccs/CCS2027/",
           "location": "Atlanta, GA, USA",
           "deadlines": {
-            "submission-projected": "2027-01-15T23:59:00-12:00"
+            "registration": "2027-01-11T23:59:00-12:00",
+            "submission": "2027-01-15T23:59:00-12:00",
+            "early-reject": "2027-03-03",
+            "rebuttal": "2027-03-22",
+            "notification": "2027-04-14",
+            "camera-ready": "2027-07-05"
           },
           "sources": [
-            "https://www.sigsac.org/ccs/CCS2027/cfp.html",
-            "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
+            "https://www.sigsac.org/ccs/CCS2027/cfp.html"
           ],
-          "verifiedOn": "2026-12-23",
-          "internal-notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
+          "verifiedOn": "2026-12-25",
+          "notes": "Online artifacts are due January 18, 2027 at 23:59 AoE. Rebuttal period is March 15–22, 2027."
         },
         {
           "id": "2027-round-2",
@@ -400,14 +404,18 @@
           "url": "https://www.sigsac.org/ccs/CCS2027/",
           "location": "Atlanta, GA, USA",
           "deadlines": {
-            "submission-projected": "2027-04-19T23:59:00-12:00"
+            "registration": "2027-04-12T23:59:00-12:00",
+            "submission": "2027-04-19T23:59:00-12:00",
+            "early-reject": "2027-06-02",
+            "rebuttal": "2027-06-28",
+            "notification": "2027-07-14",
+            "camera-ready": "2027-08-08"
           },
           "sources": [
-            "https://www.sigsac.org/ccs/CCS2027/cfp.html",
-            "https://github.com/sec-deadlines/sec-deadlines.github.io/blob/master/_data/conferences.yml"
+            "https://www.sigsac.org/ccs/CCS2027/cfp.html"
           ],
-          "verifiedOn": "2026-12-20",
-          "internal-notes": "Explicitly requested sec-deadlines forecast, including its supplied time; exception to local estimation policy. Official 2027 dates remain TBD."
+          "verifiedOn": "2026-12-25",
+          "notes": "Online artifacts are due April 22, 2027 at 23:59 AoE. Rebuttal period is June 21–28, 2027."
         }
       ]
     },
@@ -711,7 +719,7 @@
           "sources": [
             "https://eurosp2027.ieee-security.org/cfp.html"
           ],
-          "verifiedOn": "2026-12-18"
+          "verifiedOn": "2026-12-25"
         },
         {
           "id": "2028",
@@ -1242,7 +1250,7 @@
             "https://cic.iacr.org/",
             "https://cic.iacr.org/page/callforpapers"
           ],
-          "verifiedOn": "2026-12-23",
+          "verifiedOn": "2026-12-25",
           "internal-notes": "Estimate: first Monday of February, retaining the 2026 seasonal slot after all issues moved 3–4 weeks later than 2025. Working anchor, not an established annual rule."
         },
         {
@@ -1484,7 +1492,7 @@
           "sources": [
             "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
           ],
-          "verifiedOn": "2026-12-18",
+          "verifiedOn": "2026-12-25",
           "notes": "The call lists AoE dates. Submission artifacts are due August 28."
         },
         {
@@ -1503,7 +1511,7 @@
           "sources": [
             "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
           ],
-          "verifiedOn": "2026-12-18",
+          "verifiedOn": "2026-12-25",
           "notes": "The call lists AoE dates. Submission artifacts are due January 29."
         },
         {
@@ -1827,9 +1835,10 @@
           },
           "sources": [
             "https://easychair.org/cfp/latincrypt2023",
-            "https://ciencias.medellin.unal.edu.co/eventos/latincrypt/images/CFP_2025_may_10th.pdf"
+            "https://ciencias.medellin.unal.edu.co/eventos/latincrypt/images/CFP_2025_may_10th.pdf",
+            "https://latincrypt.net/index.html"
           ],
-          "verifiedOn": "2026-12-07",
+          "verifiedOn": "2026-12-25",
           "internal-notes": "Estimate: the original May and June deadlines of the two prior biennial editions point to late May. The 2023 and 2025 extensions are excluded. The series archive was unavailable at verification."
         }
       ]
