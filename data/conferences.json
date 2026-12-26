@@ -1766,7 +1766,7 @@
           "sources": [
             "https://secrypt.scitevents.org/ImportantDates.aspx?y=2027"
           ],
-          "verifiedOn": "2026-12-19"
+          "verifiedOn": "2026-12-26"
         },
         {
           "id": "2027-stage-2",
@@ -1781,7 +1781,7 @@
           "sources": [
             "https://secrypt.scitevents.org/ImportantDates.aspx?y=2027"
           ],
-          "verifiedOn": "2026-12-19"
+          "verifiedOn": "2026-12-26"
         }
       ]
     },
@@ -2042,7 +2042,7 @@
             "https://www.ndss-symposium.org/ndss2026/submissions/call-for-papers/",
             "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
           ],
-          "verifiedOn": "2026-12-07",
+          "verifiedOn": "2026-12-26",
           "internal-notes": "Estimate: Wednesday nearest April 23, the median of the three latest Summer cycle submissions."
         },
         {
@@ -2115,7 +2115,7 @@
           "sources": [
             "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/"
           ],
-          "verifiedOn": "2026-12-19",
+          "verifiedOn": "2026-12-26",
           "notes": "The call labels the schedule tentative and gives the submission date in AoE without a clock time."
         },
         {
@@ -2335,7 +2335,7 @@
             "https://petsymposium.org/cfp26.php",
             "https://petsymposium.org/cfp27.php"
           ],
-          "verifiedOn": "2026-12-07",
+          "verifiedOn": "2026-12-26",
           "internal-notes": "Estimate: the three latest PoPETs volumes all used May 31 for Issue 1."
         },
         {
@@ -2637,7 +2637,7 @@
             "https://easychair.org/cfp/CANS2025",
             "https://www.ieee-security.org/Calendar/cfps/cfp-CANS2026.html"
           ],
-          "verifiedOn": "2026-12-07",
+          "verifiedOn": "2026-12-26",
           "internal-notes": "Estimate: Friday before the April 17 median of the original April 14, April 17 and June 10 submission cutoffs. The 2025 value is the original cutoff for new submissions."
         }
       ]
