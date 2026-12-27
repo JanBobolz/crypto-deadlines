@@ -2715,6 +2715,80 @@
           "verifiedOn": "2026-12-24"
         }
       ]
+    },
+    {
+      "id": "rwc",
+      "shortName": "RWC",
+      "name": "Real World Crypto",
+      "officialName": "Real World Crypto Symposium",
+      "url": "https://rwc.iacr.org/",
+      "editions": [
+        {
+          "id": "2025",
+          "label": "2025",
+          "url": "https://rwc.iacr.org/2025/",
+          "location": "Sofia, Bulgaria",
+          "deadlines": {
+            "registration": "2024-11-15T23:59:00-12:00",
+            "submission": "2024-11-18T08:59:00-12:00",
+            "notification": "2025-01-24"
+          },
+          "notes": "Contributed talk proposals only. The symposium has no formal publication proceedings.",
+          "sources": [
+            "https://rwc.iacr.org/2025/contributed.php"
+          ],
+          "verifiedOn": "2026-12-27"
+        },
+        {
+          "id": "2026",
+          "label": "2026",
+          "url": "https://rwc.iacr.org/2026/",
+          "location": "Taipei, Taiwan",
+          "deadlines": {
+            "submission": "2025-10-10",
+            "notification": "2025-12-08"
+          },
+          "notes": "Contributed talk proposals only. The symposium has no formal publication proceedings.",
+          "sources": [
+            "https://rwc.iacr.org/2026/contributed.php"
+          ],
+          "verifiedOn": "2026-12-27",
+          "internal-notes": "The official call strikes out October 24 and December 22, leaving October 10 and December 8 as the listed dates."
+        },
+        {
+          "id": "2027",
+          "label": "2027",
+          "url": "https://rwc.iacr.org/2027/",
+          "location": "Seattle, WA, USA",
+          "deadlines": {
+            "submission": "2026-10-15",
+            "notification": "2026-12-10"
+          },
+          "notes": "Contributed talk proposals only. The symposium has no formal publication proceedings.",
+          "sources": [
+            "https://rwc.iacr.org/2027/contributed.php"
+          ],
+          "verifiedOn": "2026-12-27"
+        },
+        {
+          "id": "2028",
+          "label": "2028",
+          "location": "Bochum, Germany",
+          "deadlines": {
+            "submission-projected": "2027-10-15"
+          },
+          "notes": "Contributed talk proposals only. The symposium has no formal publication proceedings.",
+          "sources": [
+            "https://rwc.iacr.org/2025/contributed.php",
+            "https://rwc.iacr.org/2026/contributed.php",
+            "https://rwc.iacr.org/2027/contributed.php",
+            "https://rwc.iacr.org/",
+            "https://casa.rub.de/en/news/casa/news/renowned-real-world-crypto-symposium-coming-to-bochum-in-2028"
+          ],
+          "verifiedOn": "2026-12-27",
+          "internal-notes": "Median of the confirmed November 18, October 10 and October 15 submission dates from RWC 2025–2027 after comparing month/day. No weekday majority. The 2028 hosts confirmed March 29–31, 2028 in Bochum; the talk submission date has yet to be announced."
+        }
+      ]
     }
   ]
 }
