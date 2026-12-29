@@ -530,7 +530,7 @@
             "https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html",
             "https://asiaccs2027.cityu.edu.mo/important-dates/index.html"
           ],
-          "verifiedOn": "2026-12-22",
+          "verifiedOn": "2026-12-29",
           "internal-notes": "The important-dates page lists February 10 for first-round major revisions, while the call for papers lists February 12; use the call and recheck this discrepancy."
         }
       ]
@@ -733,7 +733,7 @@
             "https://eurosp2026.ieee-security.org/cfp.html",
             "https://eurosp2027.ieee-security.org/cfp.html"
           ],
-          "verifiedOn": "2026-12-06",
+          "verifiedOn": "2026-12-29",
           "internal-notes": "Estimate: November 26 midpoint of the two latest deadlines (November 20 and December 2), favoring their later cluster over older October/early-November dates. Early December remains plausible."
         }
       ]
@@ -2027,7 +2027,7 @@
           "sources": [
             "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
           ],
-          "verifiedOn": "2026-12-22",
+          "verifiedOn": "2026-12-29",
           "notes": "Interactive discussion ends November 26. Major revision resubmissions are due January 5, 2027, when minor revision decisions are also scheduled. Major revision decisions are scheduled for January 25."
         },
         {
