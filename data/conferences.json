@@ -627,7 +627,7 @@
           "sources": [
             "https://sp2027.ieee-security.org/cfpapers.html"
           ],
-          "verifiedOn": "2026-12-23"
+          "verifiedOn": "2026-12-30"
         },
         {
           "id": "2028-round-1",
@@ -1380,7 +1380,7 @@
           "sources": [
             "https://www.esorics2027.org/call-for/papers"
           ],
-          "verifiedOn": "2026-12-23"
+          "verifiedOn": "2026-12-30"
         },
         {
           "id": "2027-spring-cycle",
@@ -1395,7 +1395,7 @@
           "sources": [
             "https://www.esorics2027.org/call-for/papers"
           ],
-          "verifiedOn": "2026-12-23"
+          "verifiedOn": "2026-12-30"
         }
       ]
     },
@@ -1666,7 +1666,7 @@
             "https://www.ieee-security.org/TC/CSF2026/cfp.html",
             "https://www.ieee-security.org/TC/CSF2027/cfp.html"
           ],
-          "verifiedOn": "2026-12-07",
+          "verifiedOn": "2026-12-30",
           "internal-notes": "Estimate: midpoint of the July 24 and August 3 Summer cycle submissions. The 2025 edition used an earlier Spring cycle."
         },
         {
@@ -2350,7 +2350,7 @@
             "https://petsymposium.org/cfp26.php",
             "https://petsymposium.org/cfp27.php"
           ],
-          "verifiedOn": "2026-12-07",
+          "verifiedOn": "2026-12-30",
           "internal-notes": "Estimate: the three latest PoPETs volumes all used August 31 for Issue 2."
         },
         {
