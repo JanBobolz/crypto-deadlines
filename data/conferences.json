@@ -88,7 +88,7 @@
           "sources": [
             "https://crypto.iacr.org/2027/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-24",
+          "verifiedOn": "2026-12-31",
           "location": "Santa Barbara, CA, USA"
         }
       ]
@@ -177,7 +177,7 @@
           "sources": [
             "https://eurocrypt.iacr.org/2027/callforpapers.php"
           ],
-          "verifiedOn": "2026-12-24"
+          "verifiedOn": "2026-12-31"
         },
         {
           "id": "2028",
@@ -909,7 +909,7 @@
           "sources": [
             "https://acns2027.isg.rhul.ac.uk/calls/papers/"
           ],
-          "verifiedOn": "2026-12-24"
+          "verifiedOn": "2026-12-31"
         },
         {
           "id": "2028-round-1",
@@ -2712,7 +2712,7 @@
             "https://www.africacrypt2027.ci/call-for-papers",
             "https://www.africacrypt2027.ci/"
           ],
-          "verifiedOn": "2026-12-24"
+          "verifiedOn": "2026-12-31"
         }
       ]
     },
