@@ -395,7 +395,7 @@
           "sources": [
             "https://www.sigsac.org/ccs/CCS2027/cfp.html"
           ],
-          "verifiedOn": "2026-12-25",
+          "verifiedOn": "2027-01-01",
           "notes": "Online artifacts are due January 18, 2027 at 23:59 AoE. Rebuttal period is March 15–22, 2027."
         },
         {
@@ -414,7 +414,7 @@
           "sources": [
             "https://www.sigsac.org/ccs/CCS2027/cfp.html"
           ],
-          "verifiedOn": "2026-12-25",
+          "verifiedOn": "2027-01-01",
           "notes": "Online artifacts are due April 22, 2027 at 23:59 AoE. Rebuttal period is June 21–28, 2027."
         }
       ]
@@ -719,7 +719,7 @@
           "sources": [
             "https://eurosp2027.ieee-security.org/cfp.html"
           ],
-          "verifiedOn": "2026-12-25"
+          "verifiedOn": "2027-01-01"
         },
         {
           "id": "2028",
@@ -1492,7 +1492,7 @@
           "sources": [
             "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
           ],
-          "verifiedOn": "2026-12-25",
+          "verifiedOn": "2027-01-01",
           "notes": "The call lists AoE dates. Submission artifacts are due August 28."
         },
         {
@@ -1511,7 +1511,7 @@
           "sources": [
             "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
           ],
-          "verifiedOn": "2026-12-25",
+          "verifiedOn": "2027-01-01",
           "notes": "The call lists AoE dates. Submission artifacts are due January 29."
         },
         {
@@ -2057,7 +2057,7 @@
             "https://www.ndss-symposium.org/ndss2026/submissions/call-for-papers/",
             "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
           ],
-          "verifiedOn": "2026-12-07",
+          "verifiedOn": "2027-01-01",
           "internal-notes": "Estimate: Wednesday nearest August 6, the median of the three latest Fall cycle submissions."
         }
       ]
